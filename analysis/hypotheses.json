@@ -1,81 +1,324 @@
 {
-  "_about": "Pre-registered predictions. Written before the enriched per-object data was compiled; do not edit predictions after looking at results (add a dated 'revisions' entry instead). Hypotheses are consolidated from the ~53 interpretations listed by Guggenberger (saegewerk.org, 2021).",
-  "tests": {
-    "T1_military": "Findspots closer to forts/fortresses than the Roman-site baseline (distance-to-nearest, permutation test)",
-    "T2_sanctuary": "Findspots closer to sanctuaries/temples than baseline",
-    "T3_roads": "Findspots closer to Roman roads than baseline",
-    "T4_urban": "Share of finds in towns/vici vs rural (villa/stray) relative to baseline",
-    "T5_context": "Mix of find contexts (grave, hoard, sanctuary, military, settlement, river) vs what the hypothesis expects",
-    "T6_latitude": "Hole diameters / hole-ratio pattern varies systematically with find latitude",
-    "T7_units": "Hole diameters cluster at Roman units (digitus 18.5 mm, uncia 24.6 mm and fractions) and are consistent between objects",
-    "T8_size_spread": "Spread of overall size between objects (CV of height); precision instruments should be tight",
-    "T9_extent": "Distribution confined to the Celtic north-west vs spread across the empire (Italy, Mediterranean, East)",
-    "T10_date": "Dated contexts cluster in a particular period (e.g. 3rd-c. crisis) vs flat 2nd-4th c.",
-    "T11_markings": "Presence of numerals, scales or inscriptions (Guggenberger: none known)",
-    "T12_wear": "Wear on hole rims or knobs (needs physical examination; mostly untestable from literature)",
-    "T13_residue": "Organic residue inside (wax, food, fibre); untestable except isolated reports"
+ "_about": "Pre-registered predictions. Written before the enriched per-object data was compiled; do not edit predictions after looking at results (add a dated 'revisions' entry instead). Hypotheses are consolidated from the ~53 interpretations listed by Guggenberger (saegewerk.org, 2021).",
+ "tests": {
+  "T1_military": "Findspots closer to forts/fortresses than the Roman-site baseline (distance-to-nearest, permutation test)",
+  "T2_sanctuary": "Findspots closer to sanctuaries/temples than baseline",
+  "T3_roads": "Findspots closer to Roman roads than baseline",
+  "T4_urban": "Share of finds in towns/vici vs rural (villa/stray) relative to baseline",
+  "T5_context": "Mix of find contexts (grave, hoard, sanctuary, military, settlement, river) vs what the hypothesis expects",
+  "T6_latitude": "Hole diameters / hole-ratio pattern varies systematically with find latitude",
+  "T7_units": "Hole diameters cluster at Roman units (digitus 18.5 mm, uncia 24.6 mm and fractions) and are consistent between objects",
+  "T8_size_spread": "Spread of overall size between objects (CV of height); precision instruments should be tight",
+  "T9_extent": "Distribution confined to the Celtic north-west vs spread across the empire (Italy, Mediterranean, East)",
+  "T10_date": "Dated contexts cluster in a particular period (e.g. 3rd-c. crisis) vs flat 2nd-4th c.",
+  "T11_markings": "Presence of numerals, scales or inscriptions (Guggenberger: none known)",
+  "T12_wear": "Wear on hole rims or knobs (needs physical examination; mostly untestable from literature)",
+  "T13_residue": "Organic residue inside (wax, food, fibre); untestable except isolated reports"
+ },
+ "prediction_codes": {
+  "+": "hypothesis predicts this effect is present / high",
+  "-": "hypothesis predicts this effect is absent / low",
+  "0": "hypothesis makes no prediction",
+  "ritual": "for T5: graves/hoards/sanctuaries over-represented",
+  "practical": "for T5: settlements/workshops/military over-represented, few graves/hoards",
+  "flat": "for T10: no period preference",
+  "crisis": "for T10: concentrated c. 235-285 AD",
+  "nw": "for T9: confined to the north-west",
+  "empire": "for T9: expected wherever Romans were"
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "Rangefinder (military distance measurement)",
+   "group": "measuring",
+   "predictions": {
+    "T1_military": "+",
+    "T5_context": "practical",
+    "T7_units": "+",
+    "T8_size_spread": "-",
+    "T9_extent": "empire",
+    "T11_markings": "+",
+    "T12_wear": "+"
+   }
   },
-  "prediction_codes": {
-    "+": "hypothesis predicts this effect is present / high",
-    "-": "hypothesis predicts this effect is absent / low",
-    "0": "hypothesis makes no prediction",
-    "ritual": "for T5: graves/hoards/sanctuaries over-represented",
-    "practical": "for T5: settlements/workshops/military over-represented, few graves/hoards",
-    "flat": "for T10: no period preference",
-    "crisis": "for T10: concentrated c. 235-285 AD",
-    "nw": "for T9: confined to the north-west",
-    "empire": "for T9: expected wherever Romans were"
+  {
+   "id": "H02",
+   "name": "Surveying instrument (land survey, levelling)",
+   "group": "measuring",
+   "predictions": {
+    "T3_roads": "+",
+    "T5_context": "practical",
+    "T7_units": "+",
+    "T8_size_spread": "-",
+    "T9_extent": "empire",
+    "T11_markings": "+"
+   }
   },
-  "hypotheses": [
-    {"id": "H01", "name": "Rangefinder (military distance measurement)", "group": "measuring",
-     "predictions": {"T1_military": "+", "T5_context": "practical", "T7_units": "+", "T8_size_spread": "-", "T9_extent": "empire", "T11_markings": "+", "T12_wear": "+"}},
-    {"id": "H02", "name": "Surveying instrument (land survey, levelling)", "group": "measuring",
-     "predictions": {"T3_roads": "+", "T5_context": "practical", "T7_units": "+", "T8_size_spread": "-", "T9_extent": "empire", "T11_markings": "+"}},
-    {"id": "H03", "name": "Gauge for water-pipe (fistula) calibres", "group": "measuring",
-     "predictions": {"T4_urban": "+", "T5_context": "practical", "T7_units": "+", "T8_size_spread": "-", "T9_extent": "empire"}},
-    {"id": "H04", "name": "Gauge for coin blanks", "group": "measuring",
-     "predictions": {"T4_urban": "+", "T5_context": "practical", "T7_units": "+", "T9_extent": "empire"}},
-    {"id": "H05", "name": "Workshop gauge / standard measure (general)", "group": "measuring",
-     "predictions": {"T4_urban": "+", "T5_context": "practical", "T7_units": "+", "T8_size_spread": "-", "T12_wear": "+"}},
-    {"id": "H06", "name": "Ring-size gauge", "group": "measuring",
-     "predictions": {"T4_urban": "+", "T5_context": "practical", "T7_units": "+", "T12_wear": "+"}},
-    {"id": "H07", "name": "Agricultural sun-calendar for sowing winter grain (Wagemans)", "group": "astronomical",
-     "predictions": {"T4_urban": "-", "T5_context": "practical", "T6_latitude": "+", "T9_extent": "nw", "T12_wear": "+"}},
-    {"id": "H08", "name": "Astronomical sighting instrument (other)", "group": "astronomical",
-     "predictions": {"T6_latitude": "+", "T7_units": "+", "T8_size_spread": "-", "T11_markings": "+"}},
-    {"id": "H09", "name": "Candle holder (multi-calibre)", "group": "household",
-     "predictions": {"T4_urban": "+", "T5_context": "practical", "T7_units": "-", "T13_residue": "+", "T9_extent": "empire"}},
-    {"id": "H10", "name": "Knitting / glove-finger making tool", "group": "household",
-     "predictions": {"T4_urban": "0", "T5_context": "practical", "T12_wear": "+", "T13_residue": "+"}},
-    {"id": "H11", "name": "Flower / vase / glass-vessel stand", "group": "household",
-     "predictions": {"T4_urban": "+", "T5_context": "practical", "T9_extent": "empire"}},
-    {"id": "H12", "name": "Incense burner", "group": "household",
-     "predictions": {"T2_sanctuary": "+", "T5_context": "ritual", "T13_residue": "+"}},
-    {"id": "H13", "name": "Sceptre or staff finial (insignia of status/office)", "group": "symbolic",
-     "predictions": {"T5_context": "ritual", "T7_units": "-", "T11_markings": "-", "T12_wear": "-"}},
-    {"id": "H14", "name": "Military standard component", "group": "military",
-     "predictions": {"T1_military": "+", "T5_context": "practical", "T8_size_spread": "-", "T9_extent": "empire"}},
-    {"id": "H15", "name": "Mace head / weapon", "group": "military",
-     "predictions": {"T1_military": "+", "T12_wear": "+", "T9_extent": "empire"}},
-    {"id": "H16", "name": "Purely decorative ornament", "group": "decorative",
-     "predictions": {"T5_context": "0", "T7_units": "-", "T9_extent": "empire"}},
-    {"id": "H17", "name": "Bronze-caster's masterpiece / showpiece", "group": "decorative",
-     "predictions": {"T5_context": "0", "T7_units": "-", "T8_size_spread": "+", "T4_urban": "+"}},
-    {"id": "H18", "name": "Toy / children's plaything", "group": "game",
-     "predictions": {"T5_context": "practical", "T7_units": "-", "T12_wear": "+"}},
-    {"id": "H19", "name": "Gaming die or game piece", "group": "game",
-     "predictions": {"T5_context": "practical", "T11_markings": "+", "T12_wear": "+", "T9_extent": "empire"}},
-    {"id": "H20", "name": "Cup-and-ball (bilboquet) or ring-toss game", "group": "game",
-     "predictions": {"T5_context": "practical", "T12_wear": "+"}},
-    {"id": "H21", "name": "Divination device (fortune-telling die, pendulum)", "group": "ritual",
-     "predictions": {"T5_context": "ritual", "T7_units": "-", "T10_date": "crisis", "T9_extent": "nw"}},
-    {"id": "H22", "name": "Public cult / temple object", "group": "ritual",
-     "predictions": {"T2_sanctuary": "+", "T5_context": "ritual", "T9_extent": "nw"}},
-    {"id": "H23", "name": "Private amulet / magical or theurgic device", "group": "ritual",
-     "predictions": {"T2_sanctuary": "0", "T5_context": "ritual", "T7_units": "-", "T10_date": "crisis", "T4_urban": "0"}},
-    {"id": "H24", "name": "Druidic / Celtic religious insignia", "group": "ritual",
-     "predictions": {"T5_context": "ritual", "T9_extent": "nw", "T4_urban": "-", "T1_military": "-"}},
-    {"id": "H25", "name": "Cosmic / Platonic symbol of the universe", "group": "symbolic",
-     "predictions": {"T5_context": "ritual", "T7_units": "-", "T11_markings": "-", "T9_extent": "empire"}}
-  ]
+  {
+   "id": "H03",
+   "name": "Gauge for water-pipe (fistula) calibres",
+   "group": "measuring",
+   "predictions": {
+    "T4_urban": "+",
+    "T5_context": "practical",
+    "T7_units": "+",
+    "T8_size_spread": "-",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H04",
+   "name": "Gauge for coin blanks",
+   "group": "measuring",
+   "predictions": {
+    "T4_urban": "+",
+    "T5_context": "practical",
+    "T7_units": "+",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H05",
+   "name": "Workshop gauge / standard measure (general)",
+   "group": "measuring",
+   "predictions": {
+    "T4_urban": "+",
+    "T5_context": "practical",
+    "T7_units": "+",
+    "T8_size_spread": "-",
+    "T12_wear": "+"
+   }
+  },
+  {
+   "id": "H06",
+   "name": "Ring-size gauge",
+   "group": "measuring",
+   "predictions": {
+    "T4_urban": "+",
+    "T5_context": "practical",
+    "T7_units": "+",
+    "T12_wear": "+"
+   }
+  },
+  {
+   "id": "H07",
+   "name": "Agricultural sun-calendar for sowing winter grain (Wagemans)",
+   "group": "astronomical",
+   "predictions": {
+    "T4_urban": "-",
+    "T5_context": "practical",
+    "T6_latitude": "+",
+    "T9_extent": "nw",
+    "T12_wear": "+"
+   }
+  },
+  {
+   "id": "H08",
+   "name": "Astronomical sighting instrument (other)",
+   "group": "astronomical",
+   "predictions": {
+    "T6_latitude": "+",
+    "T7_units": "+",
+    "T8_size_spread": "-",
+    "T11_markings": "+"
+   }
+  },
+  {
+   "id": "H09",
+   "name": "Candle holder (multi-calibre)",
+   "group": "household",
+   "predictions": {
+    "T4_urban": "+",
+    "T5_context": "practical",
+    "T7_units": "-",
+    "T13_residue": "+",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H10",
+   "name": "Knitting / glove-finger making tool",
+   "group": "household",
+   "predictions": {
+    "T4_urban": "0",
+    "T5_context": "practical",
+    "T12_wear": "+",
+    "T13_residue": "+"
+   }
+  },
+  {
+   "id": "H11",
+   "name": "Flower / vase / glass-vessel stand",
+   "group": "household",
+   "predictions": {
+    "T4_urban": "+",
+    "T5_context": "practical",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H12",
+   "name": "Incense burner",
+   "group": "household",
+   "predictions": {
+    "T2_sanctuary": "+",
+    "T5_context": "ritual",
+    "T13_residue": "+"
+   }
+  },
+  {
+   "id": "H13",
+   "name": "Sceptre or staff finial (insignia of status/office)",
+   "group": "symbolic",
+   "predictions": {
+    "T5_context": "ritual",
+    "T7_units": "-",
+    "T11_markings": "-",
+    "T12_wear": "-"
+   }
+  },
+  {
+   "id": "H14",
+   "name": "Military standard component",
+   "group": "military",
+   "predictions": {
+    "T1_military": "+",
+    "T5_context": "practical",
+    "T8_size_spread": "-",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H15",
+   "name": "Mace head / weapon",
+   "group": "military",
+   "predictions": {
+    "T1_military": "+",
+    "T12_wear": "+",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H16",
+   "name": "Purely decorative ornament",
+   "group": "decorative",
+   "predictions": {
+    "T5_context": "0",
+    "T7_units": "-",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H17",
+   "name": "Bronze-caster's masterpiece / showpiece",
+   "group": "decorative",
+   "predictions": {
+    "T5_context": "0",
+    "T7_units": "-",
+    "T8_size_spread": "+",
+    "T4_urban": "+"
+   }
+  },
+  {
+   "id": "H18",
+   "name": "Toy / children's plaything",
+   "group": "game",
+   "predictions": {
+    "T5_context": "practical",
+    "T7_units": "-",
+    "T12_wear": "+"
+   }
+  },
+  {
+   "id": "H19",
+   "name": "Gaming die or game piece",
+   "group": "game",
+   "predictions": {
+    "T5_context": "practical",
+    "T11_markings": "+",
+    "T12_wear": "+",
+    "T9_extent": "empire"
+   }
+  },
+  {
+   "id": "H20",
+   "name": "Cup-and-ball (bilboquet) or ring-toss game",
+   "group": "game",
+   "predictions": {
+    "T5_context": "practical",
+    "T12_wear": "+"
+   }
+  },
+  {
+   "id": "H21",
+   "name": "Divination device (fortune-telling die, pendulum)",
+   "group": "ritual",
+   "predictions": {
+    "T5_context": "ritual",
+    "T7_units": "-",
+    "T10_date": "crisis",
+    "T9_extent": "nw"
+   }
+  },
+  {
+   "id": "H22",
+   "name": "Public cult / temple object",
+   "group": "ritual",
+   "predictions": {
+    "T2_sanctuary": "+",
+    "T5_context": "ritual",
+    "T9_extent": "nw"
+   }
+  },
+  {
+   "id": "H23",
+   "name": "Private amulet / magical or theurgic device",
+   "group": "ritual",
+   "predictions": {
+    "T2_sanctuary": "0",
+    "T5_context": "ritual",
+    "T7_units": "-",
+    "T10_date": "crisis",
+    "T4_urban": "0"
+   }
+  },
+  {
+   "id": "H24",
+   "name": "Druidic / Celtic religious insignia",
+   "group": "ritual",
+   "predictions": {
+    "T5_context": "ritual",
+    "T9_extent": "nw",
+    "T4_urban": "-",
+    "T1_military": "-"
+   }
+  },
+  {
+   "id": "H25",
+   "name": "Cosmic / Platonic symbol of the universe",
+   "group": "symbolic",
+   "predictions": {
+    "T5_context": "ritual",
+    "T7_units": "-",
+    "T11_markings": "-",
+    "T9_extent": "empire"
+   }
+  }
+ ],
+ "decision_rules": {
+  "_about": "Fixed before the enriched data was compiled (2026-11-23). Changes after seeing results go in 'revisions' with a reason.",
+  "location_sample": "Distance tests (T1-T4) use finds located to exact/site/town precision; region-only and unprovenanced finds are excluded.",
+  "baseline": "All precisely-located Pleiades places of Roman/late-antique date in our site classes, restricted to within 100 km of any dodecahedron find (i.e. 'where in this region Roman sites are known'). Each test compares the finds with 10,000 random baseline samples of the same size.",
+  "T1_T2_T4": "Statistic = share of finds within 5 km of a site of the class (forts; sanctuaries; towns). '+' if share is above the baseline at two-sided permutation p < 0.05, '-' if below at p < 0.05, else '0'. Robustness check at 10 km reported but not scored.",
+  "T3_roads": "Statistic = median distance to nearest AWMC road; '+' if smaller than baseline at p < 0.05, '-' if larger, else '0'.",
+  "T5_context": "Among finds with a known context: ritual share = (grave + hoard + sanctuary_temple) / known. 'ritual' if >= 25%, 'practical' if <= 10%, else 'mixed'. 'mixed' agrees with neither prediction. Needs >= 15 known contexts.",
+  "T6_latitude": "Objects with >= 10 measured holes: Spearman correlation of latitude with (a) max/min hole ratio and (b) mean hole diameter / height. '+' if either p < 0.025 (Bonferroni over 2), else '-'. Needs >= 8 objects.",
+  "T7_units": "Pooled hole diameters: Rayleigh test of phase (d / u mod 1) for u in {9.25, 18.5, 12.3, 24.6} mm (half/full digitus, half/full uncia). '+' if any p < 0.0125 (Bonferroni over 4), else '-'. Needs >= 60 holes.",
+  "T8_size_spread": "Coefficient of variation of height (fallback width). '-' (tight) if CV < 0.10, '+' (loose) if CV > 0.25, else '0'. Needs >= 10 objects.",
+  "T9_extent": "Share of located finds inside the north-western Celtic-substrate provinces (Britannia, the Gauls incl. Narbonensis, Germaniae, Raetia, Noricum, Pannonia; approximated as lat > 43 and lon < 21). 'nw' if >= 90%, 'empire' if < 70%, else 'mixed'.",
+  "T10_date": "Aoristic sum over finds with a dated Roman context. 'crisis' if the probability mass in AD 235-285 is >= 2x what a uniform spread over AD 150-400 would put there (i.e. >= 40%); else 'flat'. Needs >= 8 dated finds.",
+  "T11_T12_T13": "Not measurable from the dataset; scored from the published literature (Guggenberger 1999/2001) at half weight and labelled 'literature'.",
+  "scoring": "Per hypothesis: each statistical test that fits its prediction +1, conflicts -1; literature-based tests +/-0.5; '0' predictions and untestable/insufficient tests are skipped. Verdict: 'consistent' if score >= 1 and no full-weight conflict; 'contradicted' if score <= -1 or >= 2 full-weight conflicts; otherwise 'mixed'."
+ },
+ "revisions": []
 }
