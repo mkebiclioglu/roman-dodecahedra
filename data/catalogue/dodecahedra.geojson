@@ -57,6 +57,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 1), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Height 41 mm per Nouwen (single value; with/without knobs not stated); Commons exhibition caption gives ca. 4.5 cm. Weight 182.5 g as given by Nouwen (high for its size). Guggenberger 2001: Bassenge has the smallest 'largest opening' (17 mm) in the corpus. Image shows Bassenge (smaller) next to Tongeren. Hole pairs per Nouwen in Nouwen 1993 catalogue as reproduced (abridged/corrected) by J. Thiel, cpu.lu/gka/ddkat.htm (archived).",
+"condition_class": "damaged",
 "max_hole": 17
 }
 },
@@ -88,7 +89,8 @@
 "https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 2), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "Very fragmentary: only one corner with one knob preserved (Nouwen no.2). Find date unknown."
+"notes": "Very fragmentary: only one corner with one knob preserved (Nouwen no.2). Find date unknown.",
+"condition_class": "fragment"
 }
 },
 {
@@ -151,6 +153,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 3), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm is without knobs; height with knobs 81 mm (Nouwen; Commons caption 8.1 cm). 4 of 20 knobs broken off, so knob_count = 16 surviving. Hole pairs per Nouwen.",
+"condition_class": "damaged",
 "max_hole": 27
 }
 },
@@ -222,6 +225,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 5), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Greiner cites L. Jacobi, ORL B 8 (Zugmantel) 1909, 94; Nouwen 1993 no.5. Left-bank (west of Rhine) site, Lower Germany hinterland of Cologne.",
+"condition_class": "damaged",
 "max_hole": 29.8
 }
 },
@@ -284,6 +288,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 4), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Greiner 1996 measured it personally: height without knobs 5.2-5.4 cm (given as 53 mm midpoint), edge 2.3 cm. Holes in Greiner's face order 1-12: 24.2-25.5 (midpoint 24.85), 11.5, 13.4, 16.2, 13.2, 9.6, 25.9-29.0 (midpoint 27.45), 12.7?, 15.6?, 13.2, 17.4?, 12.5 mm ('?' values uncertain). Ref. O. Paret, FB Schwaben 9, 1935-38, 81-82. Commons photo (2013, Landesmuseum Württemberg, 'Stuttgart-Bad Canstatt', 2nd/3rd c.) probably shows this piece, but the photo page doesn't say which Cannstatt find it is.",
+"condition_class": "fragment",
 "max_hole": 27.45
 }
 },
@@ -331,6 +336,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 7), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Nouwen 1993 no.7. Left-bank site.",
+"condition_class": "fragment",
 "max_hole": 21.0
 }
 },
@@ -397,6 +403,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 6), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Nouwen 1993 no.6. 'Wickelshof' may be a misspelling of 'Wichelshof', the old farm name used for the Bonn fortress site. This is unverified, but it fits Greiner's 'Kastellgelände'. Coordinates are fortress-level only.",
+"condition_class": "damaged",
 "max_hole": 25.5
 }
 },
@@ -473,6 +480,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 9), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Height 5.1 cm from ALM; ALM doesn't say whether knobs are included. ALM says 'twelve openings' and '30 small balls'; 30 is probably an error for 20 (30 is the edge count). ALM gives a generic date of 2nd-4th c. AD. Refs: ORL B 10 (Feldberg) 1905, 22-23 no.3; Conze 1892, 209f. There is a 3D model on the Saalburg/ALM media page.",
+"condition_class": "complete",
 "max_hole": 24.0
 }
 },
@@ -546,6 +554,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 12), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "hole_diameters_mm gives only the largest hole pair (24 and 23 mm, Guggenberger 2000 n.66). Guggenberger matches this pair to the rod diameter and takes it as evidence that the object was mounted on a staff. Refs: Pirling, KölnJb 9, 1967/68, 39; Pirling 1986, 111; Pirling 1989, 30 no.339f, 64f no.3040, pl. 18-19, 134, 153. Left-bank site (Lower German Limes).",
+"condition_class": "damaged",
 "max_hole": 24.0
 }
 },
@@ -650,6 +659,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 10), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Ref. L. Lindenschmit, WDZ 15, 1895/96, 370; Saint-Venant no.9; Nouwen no.10. Left-bank site.",
+"condition_class": "complete",
 "max_hole": 27.0
 }
 },
@@ -716,6 +726,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 15), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Possibly a grave find, so classed as unknown. Refs: Loeschcke, Lampen aus Vindonissa (1919) 353; M. Petrovszky in Petrovszky/Transier, Die Römerzeit, Kat. Hist. Mus. Speyer (1994) 78-79. Left-bank site.",
+"condition_class": "damaged",
 "max_hole": 22.0
 }
 },
@@ -765,6 +776,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 11), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Lost (verschollen). Roser's description: 20 corner knobs 'the size of a pea' and 12 circular openings, none equal to another. 'complete' follows that description. Refs: Steck, Württ. Jb. 1837, 403-410; Haug/Sixt 1900 no.201; A. Mettler, ORL B 60 (Köngen) 1907, 36 no.31.",
+"condition_class": "complete",
 "max_hole": 21.9
 }
 },
@@ -820,6 +832,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 13), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Military workshop context: the find_context could also be 'military'. Ref. G. Behrens/E. Brenner, MainzZ 6, 1911, 107, 113; Nouwen no.13. Left-bank site.",
+"condition_class": "damaged",
 "max_hole": 21.0
 }
 },
@@ -886,6 +899,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 16), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Ref. Conze 1892, 206 no.8; Saint-Venant no.8; Nouwen no.16. Left-bank site.",
+"condition_class": "complete",
 "max_hole": 24.0
 }
 },
@@ -997,6 +1011,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 17), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "The DDB record is for a copy (Nachbildung) of the original. It gives the original fragment's weight as 122 g. Its dimensions (H 7.8 cm, W 3.2 cm, D 4.2 cm) are unclear and refer to the copy, so they are not used. Refs: Kolling, Saarheimat 28, 1984, 250-252; Kolling 1987; Kolling 1993, 124-125. Left-bank site.",
+"condition_class": "fragment",
 "max_hole": 32.0
 }
 },
@@ -1034,7 +1049,8 @@
 "http://www.sabine-faust.de/app/download/24945566/FuA+35-2003+Seite+31-35.pdf",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 19), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "Faust 2003: well over half survives; five or probably six faces are complete, two partial, three missing. 'Die Höhe des Körpers wird mit 5 cm angegeben' (body height, apparently without knobs). Refs: Quednow 1820 II 174 pl. XX 3; Faust, TrZ 58, 1995, 383 Kat. A 131; TrZ 7, 1932, 185 fig. 14c."
+"notes": "Faust 2003: well over half survives; five or probably six faces are complete, two partial, three missing. 'Die Höhe des Körpers wird mit 5 cm angegeben' (body height, apparently without knobs). Refs: Quednow 1820 II 174 pl. XX 3; Faust, TrZ 58, 1995, 383 Kat. A 131; TrZ 7, 1932, 185 fig. 14c.",
+"condition_class": "damaged"
 }
 },
 {
@@ -1067,7 +1083,8 @@
 "https://web.archive.org/web/20010220212410/http://www.cpu.lu:80/gka/d_bgr/katalog.htm",
 "http://www.sabine-faust.de/app/download/24945566/FuA+35-2003+Seite+31-35.pdf"
 ],
-"notes": "Known only from a rough sketch in the inventory book. One complete face with a large hole and five knobs survived, plus parts of adjacent faces, two of them with large openings. No decoration recorded. The recorded size of 7 cm can't be evaluated (possibly bent). Ref. Loeschcke 1919, 353 n.408."
+"notes": "Known only from a rough sketch in the inventory book. One complete face with a large hole and five knobs survived, plus parts of adjacent faces, two of them with large openings. No decoration recorded. The recorded size of 7 cm can't be evaluated (possibly bent). Ref. Loeschcke 1919, 353 n.408.",
+"condition_class": "fragment"
 }
 },
 {
@@ -1140,6 +1157,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 20), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Two inventory numbers are given, possibly for two fragments. Refs: A. von Cohausen, NassAnn 15, 1879, 393-394; Conze 1892, 206 no.7; E. Ritterling, ORL B 31 (Wiesbaden) 1909, 98 no.87; Pinsker 1994, 247. Right bank of the Rhine, but Wiesbaden was partly reoccupied later, so the c. 260 terminus is less certain here.",
+"condition_class": "fragment",
 "max_hole": 18.4
 }
 },
@@ -1179,7 +1197,8 @@
 "http://www.sabine-faust.de/app/download/24945566/FuA+35-2003+Seite+31-35.pdf",
 "https://de.wikipedia.org/wiki/Alteburg_(Zell)"
 ],
-"notes": "Ref. K.-J. Gilles, TrZ Beih. 7 (1985) 218 pl. 27,10. Faust 2003 publishes a new photo after restoration. find_context 'settlement_town' is an approximation: it is a fortified late Roman hilltop settlement. Left-bank site (Moselle)."
+"notes": "Ref. K.-J. Gilles, TrZ Beih. 7 (1985) 218 pl. 27,10. Faust 2003 publishes a new photo after restoration. find_context 'settlement_town' is an approximation: it is a fortified late Roman hilltop settlement. Left-bank site (Moselle).",
+"condition_class": "fragment"
 }
 },
 {
@@ -1221,7 +1240,8 @@
 "https://www.cambridge.org/core/product/identifier/S000358152510036X/type/journal_article",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 21), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "Ref. L. Jacobi / W. Barthel, 'Einzelfunde', ORL B II 1 no.8 (Zugmantel) 1909, 94-95 no.20; Nouwen no.21. The Zugmantel fort had a large vicus. Greiner gives only 'Kastellgelände'."
+"notes": "Ref. L. Jacobi / W. Barthel, 'Einzelfunde', ORL B II 1 no.8 (Zugmantel) 1909, 94-95 no.20; Nouwen no.21. The Zugmantel fort had a large vicus. Greiner gives only 'Kastellgelände'.",
+"condition_class": "fragment"
 }
 },
 {
@@ -1268,6 +1288,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 33), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "No measurements were found online. The 3rd-century date is an unsourced Wikidata statement.",
+"condition_class": "fragment",
 "max_hole": 28.0
 }
 },
@@ -1341,6 +1362,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 34), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "We assume the Besançon museum piece (inv. 894.19.1) is G. No.30, but this is not confirmed. The inventory number suggests the museum accessioned it in 1894, while Guggenberger gives 1863 as the discovery year. The museum and findspot data come from a user-written Commons caption (uploaded 2026), not from the museum's own catalogue. French Wikipedia uses the same photo.",
+"condition_class": "complete",
 "max_hole": 33.0
 }
 },
@@ -1386,6 +1408,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 35), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "The image is a 19th-century drawing published by Félix Liénard in 1884, uploaded to Commons. The département (Meuse) is correct.",
+"condition_class": "fragment",
 "max_hole": 24.0
 }
 },
@@ -1450,6 +1473,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 36), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Guggenberger assigns type 6. The département (Cher) is correct. No online record found.",
+"condition_class": "complete",
 "max_hole": 29.0
 }
 },
@@ -1492,6 +1516,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 37), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "LIST ERROR: Guggenberger puts Coulandon in Cher, but the commune is in Allier (03), near Moulins (Wikidata Q657466). No online record of the object found.",
+"condition_class": "fragment",
 "max_hole": 6.0
 }
 },
@@ -1544,6 +1569,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 38), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Found in 1988 according to Guggenberger. No online record or publication found. Commons has a photo of bronze dodecahedra in the Musée archéologique de Strasbourg (https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_archeo_strasbourg_dodecaedres_en_bronze.JPG), but the objects are not identified, so it is not linked here. The département (Bas-Rhin) is correct.",
+"condition_class": "damaged",
 "max_hole": 18.0
 }
 },
@@ -1608,6 +1634,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 39), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "LIST ERROR (spelling): the commune is Lapeyrouse-Mornay, not 'Mournay'. The département (Drôme) is correct.",
+"condition_class": "complete",
 "max_hole": 25.0
 }
 },
@@ -1674,6 +1701,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 41), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Guggenberger assigns type 2a and a discovery year of 1847. The département (Haute-Saône) is correct. No online record found.",
+"condition_class": "complete",
 "max_hole": 28.0
 }
 },
@@ -1703,7 +1731,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 42), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "This is the earliest documented piece (before 1759; Caylus, Recueil d'antiquités). Most of the Caylus collection went to the Cabinet du roi, now the BnF Monnaies, médailles et antiques (https://www.bnf.fr/fr/archeologie-et-objets-dart), but no BnF record of this dodecahedron was found, so museum is left null."
+"notes": "This is the earliest documented piece (before 1759; Caylus, Recueil d'antiquités). Most of the Caylus collection went to the Cabinet du roi, now the BnF Monnaies, médailles et antiques (https://www.bnf.fr/fr/archeologie-et-objets-dart), but no BnF record of this dodecahedron was found, so museum is left null.",
+"condition_class": "fragment"
 }
 },
 {
@@ -1795,6 +1824,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 43), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Commons has a photo of a dodecahedron in a Poitiers museum (https://commons.wikimedia.org/wiki/File:Dodeca%C3%ABder_potiers.JPG) but does not say which of the two Poitiers pieces it shows.",
+"condition_class": "complete",
 "max_hole": 23.0
 }
 },
@@ -1860,6 +1890,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 44), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Guggenberger names 'Blossac' as the findspot. We assume this means the Blossac park/quarter in Poitiers; the coordinates are approximate.",
+"condition_class": "damaged",
 "max_hole": 24.0
 }
 },
@@ -1925,6 +1956,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 45), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "No online museum record found (the Musée Saint-Remi collections were searched without success).",
+"condition_class": "complete",
 "max_hole": 30.0
 }
 },
@@ -1992,6 +2024,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 46), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Guggenberger spells the name without the hyphen; the commune is Saint-Parize-le-Châtel. The département (Nièvre) is correct. This is probably one of the Nièvre pieces published by J. de Saint-Venant (1907, 'Dodécaèdres perlés en bronze creux ajouré de l'époque gallo-romaine', Nevers), which was not accessible online.",
+"condition_class": "complete",
 "max_hole": 23.0
 }
 },
@@ -2037,6 +2070,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 47), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Guggenberger spells the name without the hyphen; the commune is Saint-Révérien. The département (Nièvre) is correct.",
+"condition_class": "damaged",
 "max_hole": 20.0
 }
 },
@@ -2072,7 +2106,8 @@
 "https://www.wikidata.org/wiki/Q134501",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 48), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "LIST ERROR: Guggenberger puts the commune in Nièvre, but Savigny-sous-Mâlain is in Côte-d'Or (21), arrondissement de Dijon (Wikidata Q134501). It is also spelled 'Mâlain'. The commune neighbours Mâlain (Roman Mediolanum), but no source links the find to that site."
+"notes": "LIST ERROR: Guggenberger puts the commune in Nièvre, but Savigny-sous-Mâlain is in Côte-d'Or (21), arrondissement de Dijon (Wikidata Q134501). It is also spelled 'Mâlain'. The commune neighbours Mâlain (Roman Mediolanum), but no source links the find to that site.",
+"condition_class": "complete"
 }
 },
 {
@@ -2137,6 +2172,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 50), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Discovered in 1842 according to Guggenberger. No online record found.",
+"condition_class": "damaged",
 "max_hole": 24.0
 }
 },
@@ -2198,6 +2234,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 51), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Commons has a photo of a 'dodécaèdre perlé, époque romaine, alliage cuivreux' in the Musée des beaux-arts et d'archéologie de Vienne (https://commons.wikimedia.org/wiki/File:Dodecaedre_Vienne_28072011.jpg). It is probably this object, but that is unconfirmed, so museum and image are left null. The département (Isère) is correct.",
+"condition_class": "complete",
 "max_hole": 24.0
 }
 },
@@ -2231,7 +2268,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 54), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "Earliest recorded dodecahedron (SAL minutes SAL/02/003/117). Described as 'a piece of mixed metal... twelve sides, with an equal number of perforations', egg-sized, with a knob at each corner (Mental Floss quoting the 1739 report); no measurements. Present whereabouts not found. Aston is adjacent to Stevenage: No.71 Stevenage (date unknown) could be the same object, but no source confirms this."
+"notes": "Earliest recorded dodecahedron (SAL minutes SAL/02/003/117). Described as 'a piece of mixed metal... twelve sides, with an equal number of perforations', egg-sized, with a knob at each corner (Mental Floss quoting the 1739 report); no measurements. Present whereabouts not found. Aston is adjacent to Stevenage: No.71 Stevenage (date unknown) could be the same object, but no source confirms this.",
+"possible_duplicate_of": "G71"
 }
 },
 {
@@ -2297,6 +2335,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 55), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "1849 SAL catalogue: 'a ball attached to each angle'; 'each side measures, in diameter, 2 1/5 inches' (c.56 mm, a face measurement, so not entered as width); holes 'increasing gradually from six-tenths to about 1 1/2 inch'. hole_diameters_mm gives only the min and max (0.6 and 1.5 in, converted). Wikipedia says the SAL example was cast as one piece including the balls (Hill 1994, Antiq J 74).",
+"condition_class": "complete",
 "max_hole": 40.0
 }
 },
@@ -2398,6 +2437,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 57), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "The 1849 SAL catalogue describes the 1846 Fishguard piece as 'of smaller size, and without balls at the angles' (hence knob_count 0). The BM holds 1924,0411.1, 'Copper alloy ?ornament', Romano-British, findspot Fishguard, purchased from Thomas James (ref. Guide to the Antiquities of Roman Britain 1964, p.78 fig.40.5). No source states that the BM piece and the 1846 piece are the same object. BM image from the record's og:image. Westernmost dodecahedron find (Dragonidesova 2025).",
+"condition_class": "complete",
 "max_hole": 40.0
 }
 },
@@ -2460,6 +2500,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 58), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Hereford Museum's record for the Kenchester piece mentions 'one discovered at Goodrich in the south of Herefordshire in 1877-78'. No other details found.",
+"condition_class": "complete",
 "max_hole": 14.28
 }
 },
@@ -2527,6 +2568,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 59), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Museum record: 'Bronze dodecahedron. Rilled design along joins. One knob absent - smoothed over. Overall size 70-80 mm.' (Overall size too vague for width_mm.) Guggenberger cites this museum page for No.107 (Kenchester 2), not No.64. The record describes the 1986 complete piece (L217) and separately mentions a fragment, so the 1986 piece is assigned here to No.64 ('before 1992') and the fragment to No.107. Please check this assignment against Guggenberger's numbering.",
+"condition_class": "damaged",
 "max_hole": 18.0
 }
 },
@@ -2591,6 +2633,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 60), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Only Guggenberger's entry was found (Cornhill, 1927, type 1b). Museum and details not traced online.",
+"condition_class": "complete",
 "max_hole": 21.0
 }
 },
@@ -2632,6 +2675,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 61), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Only Guggenberger's entry was found (Victoria Embankment, 1912). A Thames-side/river find is possible but not attested.",
+"condition_class": "damaged",
 "max_hole": 34.0
 }
 },
@@ -2671,6 +2715,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 62), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "If the temple-complex attribution is confirmed (Wheeler & Wheeler 1932), set find_context to sanctuary_temple and coord_precision to site.",
+"condition_class": "fragment",
 "max_hole": 12.0
 }
 },
@@ -2718,6 +2763,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 64), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Allason-Jones & Miket 1984, Catalogue of Small Finds from South Shields Roman Fort, no. 3.741. Face width 52 mm, face length 48 mm (per PAS YORYM-41CD72 quoting the museum). Overall dimensions not found.",
+"condition_class": "damaged",
 "max_hole": 22.0
 }
 },
@@ -2774,6 +2820,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 63), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Report: 'H(total):65mm W:65mm' (with knobs), 'almost complete'. Published as Nouwen 1993 no. 63. Allason-Jones suggests the two opposed undecorated holes could fit a shaft (sceptre-head theory). Dating conflict: Guggenberger gives 1990 as the discovery year, Newcastle University says 'unearthed in Newcastle in the 1970s', and the fort excavations ran from the late 1970s to the late 1980s. date_from 270 approximates 'late third century'.",
+"condition_class": "damaged",
 "max_hole": 24
 }
 },
@@ -2822,6 +2869,8 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 53), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Only Guggenberger's entry was found (date of discovery unknown). This could duplicate No.59 Aston, which is next to Stevenage, but that is not confirmed.",
+"condition_class": "damaged",
+"possible_duplicate_of": "G59",
 "max_hole": 22.0
 }
 },
@@ -2853,7 +2902,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/",
 "https://web.archive.org/web/20010220212410/http://www.cpu.lu:80/gka/d_bgr/katalog.htm"
 ],
-"notes": "Unpublished; information from J. Krier to Greiner, 13.3.1995. Greiner: possibly identical with No.73 (Luxemburg 1), so a possible duplicate."
+"notes": "Unpublished; information from J. Krier to Greiner, 13.3.1995. Greiner: possibly identical with No.73 (Luxemburg 1), so a possible duplicate.",
+"possible_duplicate_of": "G73"
 }
 },
 {
@@ -2884,7 +2934,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/",
 "https://web.archive.org/web/20010220212410/http://www.cpu.lu:80/gka/d_bgr/katalog.htm"
 ],
-"notes": "Unpublished (J. Krier to Greiner 1995). Possibly identical with No.72 Dalheim (Greiner), so a possible duplicate. Provenance uncertain, so lat/lon are only indicative."
+"notes": "Unpublished (J. Krier to Greiner 1995). Possibly identical with No.72 Dalheim (Greiner), so a possible duplicate. Provenance uncertain, so lat/lon are only indicative.",
+"possible_duplicate_of": "G72"
 }
 },
 {
@@ -2967,6 +3018,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 66), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 77 mm with knobs (Nouwen). Cast in the Museum Wiesbaden. Guggenberger 2001: smallest spread between largest and smallest hole (5 mm). Find year 1876 in Greiner and Nouwen (donated to RMO 1876) vs 1875 in Guggenberger's list. Beauvois 1878 swapped the Elst and Hartwerd illustrations, and the false 'Vieuwert' attribution belongs to this piece (Greiner).",
+"condition_class": "complete",
 "max_hole": 18
 }
 },
@@ -3019,6 +3071,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 67), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 68 mm with knobs (Nouwen). Outside the empire (Barbaricum, Frisian terp area). LIST ERROR: 'Wonseradeed' should read Wonseradeel (former municipality, now Súdwest-Fryslân). Find date: Guggenberger 'before 1874', Greiner 1876, Nouwen 1878.",
+"condition_class": "complete",
 "max_hole": 28
 }
 },
@@ -3065,6 +3118,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 68), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Fragment, only 2 faces preserved; surviving height 45 mm and weight 10 g. Holes listed are the 4 surviving or measurable ones.",
+"condition_class": "fragment",
 "max_hole": 16.5
 }
 },
@@ -3119,6 +3173,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 69), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Measurements from Greiner's own examination (1993): height without knobs 4.28 cm, edge 1.9 cm, openings listed as face pairs 1/7, 2/8 and so on. Two openings were given as ranges (19.1-20.0 and 22.0-22.8 mm) and are entered as midpoints. Nouwen's figures for the Carnuntinum piece differ (58 mm with knobs, 49 without; holes 7,8,10,12,13,15,16,16,16,17,20,22). Weight 45.22 g is from Nouwen. Published by Kurzweil 1957.",
+"condition_class": "complete",
 "max_hole": 22.4
 }
 },
@@ -3160,6 +3215,7 @@
 "https://web.archive.org/web/20010220210803/http://www.cpu.lu:80/gka/d_bgr/masse.htm"
 ],
 "notes": "Fragment. Height without knobs 6.18 cm and edge 2.74 cm are reconstructed by Greiner from his 'Kenngrößen'. Hole sizes are rounded because of damage.",
+"condition_class": "fragment",
 "max_hole": 26
 }
 },
@@ -3200,6 +3256,7 @@
 "https://web.archive.org/web/20010220210803/http://www.cpu.lu:80/gka/d_bgr/masse.htm"
 ],
 "notes": "Fragment, unpublished before Greiner. Height without knobs 5.4 cm and edge 2.4 cm are reconstructed. Hole sizes are rounded.",
+"condition_class": "fragment",
 "max_hole": 30
 }
 },
@@ -3235,7 +3292,8 @@
 "https://www.zobodat.at/pdf/VeroeffFerd_80_0067-0084.pdf",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 65), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "Heaviest (near-)complete dodecahedron, 578.6 g (Guggenberger 2001). In the Zagreb museum inventory since 1863/64. Nouwen wrongly lists the find country as Yugoslavia, and older literature cites it as a 'Mus. Agram/Zagreb' piece (Greiner corrections). A Commons photo of a dodecahedron in the Zagreb Archaeological Museum (File:Predmet iz antike.JPG) probably shows this object, but that is not confirmed, so no image_url is given."
+"notes": "Heaviest (near-)complete dodecahedron, 578.6 g (Guggenberger 2001). In the Zagreb museum inventory since 1863/64. Nouwen wrongly lists the find country as Yugoslavia, and older literature cites it as a 'Mus. Agram/Zagreb' piece (Greiner corrections). A Commons photo of a dodecahedron in the Zagreb Archaeological Museum (File:Predmet iz antike.JPG) probably shows this object, but that is not confirmed, so no image_url is given.",
+"condition_class": "complete"
 }
 },
 {
@@ -3269,7 +3327,8 @@
 "https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm",
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 72), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
-"notes": "Lost. Known from Bruckner 1763, pl. VIII,24."
+"notes": "Lost. Known from Bruckner 1763, pl. VIII,24.",
+"condition_class": "fragment"
 }
 },
 {
@@ -3341,6 +3400,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 71), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "Very fragmentary; 28 mm and 4 g refer to the surviving fragment.",
+"condition_class": "fragment",
 "max_hole": 9
 }
 },
@@ -3394,6 +3454,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 70), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 63 mm with knobs (Nouwen). Only 7 of 12 hole diameters are known. If the date were secure it would be the earliest dodecahedron, but the dating is doubted.",
+"condition_class": "fragment",
 "max_hole": 21
 }
 },
@@ -3449,6 +3510,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 73), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 68.5 mm with knobs (Nouwen). LIST ERROR: Guggenberger gives the discovery year as 1882, but Greiner and Nouwen give 1872 (inventory 1872/1936); 1882 is the year of first publication (Journal de Genève, Blümner). The Commons photo, taken in the Avenches museum and presumably of this piece, says 'found in a house'.",
+"condition_class": "complete",
 "max_hole": 21
 }
 },
@@ -3583,6 +3645,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 75), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 70 mm with knobs (Nouwen). Cast in the MAN Saint-Germain-en-Laye (inv. 53706). Older literature misplaces it as 'Genf', 'Redlingen' or 'Radelfingen Kt. Aargau' (Greiner corrections).",
+"condition_class": "damaged",
 "max_hole": 26
 }
 },
@@ -3636,6 +3699,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 76), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 75 mm with knobs (Nouwen). Formerly in the Kantonales Antiquarium Aarau.",
+"condition_class": "complete",
 "max_hole": 23
 }
 },
@@ -3689,6 +3753,7 @@
 "Nouwen 1993, De Romeinse pentagon-dodecaëder (catalogue no. 77), as reproduced by J. Thiel: https://web.archive.org/web/20001119160000/http://www.cpu.lu:80/gka/ddkat.htm"
 ],
 "notes": "height_mm without knobs; 60 mm with knobs (Nouwen). Nouwen marks the findspot 'Zürich ?'.",
+"condition_class": "damaged",
 "max_hole": 26.5
 }
 },
@@ -3850,6 +3915,7 @@
 "https://web.archive.org/web/19991108203422/http://www.cpu.lu:80/gka/publicat/ddk_mi.htm"
 ],
 "notes": "Fragment 32 x 33 mm. Estimated original height c. 60 mm with knobs (Köberle formula). The 34 mm opening is on face 1. LIST ERROR (likely): Nospelt is not a commune. Goeblange belongs to the commune of Koerich and Nospelt to Kehlen (general knowledge), and the villa lies between the two villages.",
+"condition_class": "fragment",
 "max_hole": 34
 }
 },
@@ -3893,7 +3959,8 @@
 "https://journals.openedition.org/rao/680",
 "https://commons.wikimedia.org/wiki/File:Jublains_-_mus%C3%A9e_arch%C3%A9ologique_d%C3%A9partemental_37.jpg"
 ],
-"notes": "Source: Guillier, Delage & Besombes 2008, Revue archéologique de l'Ouest 25, pp. 269-289 (doi:10.4000/rao.680). Height: 59 mm as it stands, i.e. including knobs; 48-52 mm face to face without knobs. Holes: the 10 circular holes range from 10.5 to 22 mm (individual values are not published), and there are 2 opposed oval holes of 21x26 mm. knob_count 20 follows from 'chaque sommet ... une petite boule'. The museum attribution comes from a Commons photo caption, which gives the provenance as 'site de la mairie de Jublains' rather than 'Impasse Romaine', so the identity is probable but not certain. The article gives no inventory number."
+"notes": "Source: Guillier, Delage & Besombes 2008, Revue archéologique de l'Ouest 25, pp. 269-289 (doi:10.4000/rao.680). Height: 59 mm as it stands, i.e. including knobs; 48-52 mm face to face without knobs. Holes: the 10 circular holes range from 10.5 to 22 mm (individual values are not published), and there are 2 opposed oval holes of 21x26 mm. knob_count 20 follows from 'chaque sommet ... une petite boule'. The museum attribution comes from a Commons photo caption, which gives the provenance as 'site de la mairie de Jublains' rather than 'Impasse Romaine', so the identity is probable but not certain. The article gives no inventory number.",
+"condition_class": "complete"
 }
 },
 {
@@ -4020,7 +4087,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/",
 "https://liemersverleden.nl/archeologie/engels/dodecahedron.htm"
 ],
-"notes": "Fragment c. 2.5 cm wide, which is the fragment size and not the overall diameter. The site is outside the empire (Barbaricum). find_context 'villa_rural' is a stand-in for a native rural settlement. The metalworking finds suggest scrap or raw material, as in the Slovak Barbaricum finds. Verwers 2001 (Patina) published it."
+"notes": "Fragment c. 2.5 cm wide, which is the fragment size and not the overall diameter. The site is outside the empire (Barbaricum). find_context 'villa_rural' is a stand-in for a native rural settlement. The metalworking finds suggest scrap or raw material, as in the Slovak Barbaricum finds. Verwers 2001 (Patina) published it.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4108,7 +4176,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/ (archived: http://web.archive.org/web/20260811113409/http://saegewerk.org/laboratory/dodekaeder-dodecahedron/)",
 "http://www.sabine-faust.de/app/download/24945566/FuA+35-2003+Seite+31-35.pdf"
 ],
-"notes": "Five fragments; all 12 faces survive wholly or in part, broken and bent only during recent dumping. Edge length 1.9 cm, original height without the cast-on knobs c. 4.3 cm (Faust). Wax remoulding and resin cast reconstruction by E. Lewald (2000). Guggenberger cites Faust 2003, 33f. Context is redeposited spoil, so the stratigraphic context is lost."
+"notes": "Five fragments; all 12 faces survive wholly or in part, broken and bent only during recent dumping. Edge length 1.9 cm, original height without the cast-on knobs c. 4.3 cm (Faust). Wax remoulding and resin cast reconstruction by E. Lewald (2000). Guggenberger cites Faust 2003, 33f. Context is redeposited spoil, so the stratigraphic context is lost.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4147,6 +4216,7 @@
 "http://www.sabine-faust.de/app/download/24945566/FuA+35-2003+Seite+31-35.pdf"
 ],
 "notes": "Fragment of 4.95 cm overall length: one edge with two cast-on knobs and remains of four faces; bent. Edge length 2.8 cm gives a height of 'etwas mehr als 6 cm' without knobs (height_mm=60 is a lower bound). Knob diameter c. 11 mm. Holes are lower bounds: 'wenig mehr als zwei Zentimeter' and 'mehr als 3 cm'. Guggenberger cites Faust 2003, 32f.",
+"condition_class": "fragment",
 "max_hole": 30
 }
 },
@@ -4178,7 +4248,8 @@
 "https://web.archive.org/web/20240618213217/https://www.herefordshire.gov.uk/history-lives/museums-collections-search?Id=20357",
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/"
 ],
-"notes": "Assignment of the museum's fragment to No.107 follows Guggenberger's citation of the same museum page. See No.64."
+"notes": "Assignment of the museum's fragment to No.107 follows Guggenberger's citation of the same museum page. See No.64.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4326,7 +4397,8 @@
 "https://finds.org.uk/database/artefacts/record/id/246648",
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
-"notes": "PAS: 'incomplete'. Six complete faces survive, plus halves of five more; one knob broken off and loose. Faces about 42 x 38 mm. PAS dimensions: length 50, width 82.4, thickness 5.8 mm (width_mm taken from the PAS 'width' field, probably the overall width). Weight 270 g. List error: PAS records the place as Fridaythorpe (parish next to Wetwang), not Wetwang. PAS date range AD 1-400 is broad-period only."
+"notes": "PAS: 'incomplete'. Six complete faces survive, plus halves of five more; one knob broken off and loose. Faces about 42 x 38 mm. PAS dimensions: length 50, width 82.4, thickness 5.8 mm (width_mm taken from the PAS 'width' field, probably the overall width). Weight 270 g. List error: PAS records the place as Fridaythorpe (parish next to Wetwang), not Wetwang. PAS date range AD 1-400 is broad-period only.",
+"condition_class": "damaged"
 }
 },
 {
@@ -4365,6 +4437,7 @@
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
 "notes": "Two joining fragments: most of one face and parts of five adjacent faces; four corner knobs survive (each c.13.5 mm diameter). One complete hole is c.15.75 mm. Weight is for the fragments. knob_count = surviving knobs. PAS date is broad period (AD 43-410) only.",
+"condition_class": "fragment",
 "max_hole": 15.75
 }
 },
@@ -4461,6 +4534,7 @@
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
 "notes": "width_mm is the PAS 'maximum diameter' of 82 mm. hole_diameters_mm gives only the smallest and largest holes. Returned to finder. PAS date is broad period only.",
+"condition_class": "complete",
 "max_hole": 20
 }
 },
@@ -4498,6 +4572,7 @@
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
 "notes": "Fragment: two complete faces plus remains of six more; 52.4 x 48.7 mm, 29.1 mm deep, max 3.7 mm thick; 46.79 g (fragment). The two complete faces have holes 10-11 mm in diameter (not listed individually), and a third face has an 18.3 mm hole. Faces 29-30 mm from corner to mid-side. knob_count = surviving knobs. Other ref: Hampshire Cultural Trust entry form WINCM 629. Returned to finder.",
+"condition_class": "fragment",
 "max_hole": 18.3
 }
 },
@@ -4532,7 +4607,8 @@
 "https://finds.org.uk/database/artefacts/record/id/892334",
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
-"notes": "Fragment: one complete edge with two lugs; 29.5 x 18.7 x 7.2 mm; 3.8 g. The PAS completeness field says 'Complete', which contradicts the description (a fragment). knob_count = surviving knobs."
+"notes": "Fragment: one complete edge with two lugs; 29.5 x 18.7 x 7.2 mm; 3.8 g. The PAS completeness field says 'Complete', which contradicts the description (a fragment). knob_count = surviving knobs.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4570,7 +4646,8 @@
 "https://finds.org.uk/database/artefacts/record/id/599882",
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
-"notes": "Fragment: one complete edge, two cylindrical lugs (13.05 and 12.40 mm diameter), short sections of four other edges; 37.65 x 26.15 x 21.05 mm; 27.13 g. PAS locates it 'Near Market Lavington' (about 7 km south of Devizes). Guggenberger's 'near Devizes' is acceptable but imprecise."
+"notes": "Fragment: one complete edge, two cylindrical lugs (13.05 and 12.40 mm diameter), short sections of four other edges; 37.65 x 26.15 x 21.05 mm; 27.13 g. PAS locates it 'Near Market Lavington' (about 7 km south of Devizes). Guggenberger's 'near Devizes' is acceptable but imprecise.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4606,7 +4683,8 @@
 "https://www.cambridge.org/core/journals/britannia/article/gloucester-hoard-of-roman-bronze/C9CC0C9FA57A2F98718AAB5C3690B1AB",
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/"
 ],
-"notes": "PAS item 3: 'Dodecahedron fragment retaining three knops'. Coombe & Henig 2020 (Britannia 51, 225-64) catalogue no. 25 per Guggenberger. No measurements were in the sources read. knob_count = surviving knobs. 'Undergoing further examination at a museum' (PAS)."
+"notes": "PAS item 3: 'Dodecahedron fragment retaining three knops'. Coombe & Henig 2020 (Britannia 51, 225-64) catalogue no. 25 per Guggenberger. No measurements were in the sources read. knob_count = surviving knobs. 'Undergoing further examination at a museum' (PAS).",
+"condition_class": "fragment"
 }
 },
 {
@@ -4702,7 +4780,8 @@
 "http://saegewerk.org/laboratory/dodekaeder-dodecahedron/ (archived: http://web.archive.org/web/20260811113409/http://saegewerk.org/laboratory/dodekaeder-dodecahedron/)",
 "https://www.deutsche-limeskommission.de/fileadmin/user_upload/Der_Limes_2012_2.pdf"
 ],
-"notes": "Friedrich, Der Limes 6/2012 Heft 2, 24-27 (dodecahedron pp. 25-26, with photo and 5 cm scale; no dimensions in the text). Guggenberger's 'before 1913' matches the end of the RLK excavations in 1912. | related_objects: Arloff (Kr. Euskirchen) bronze icosahedron with corner knobs, RLM Bonn Inv. 53,356 (Faust 2003). Not a dodecahedron, so not included. Greiner 1996 notes that a supposed find from Pfünz (Oldenstein 1982, 23) is not a dodecahedron. No post-2021 German finds found online. Guggenberger 2024 extends his list to no.134, but I couldn't access it."
+"notes": "Friedrich, Der Limes 6/2012 Heft 2, 24-27 (dodecahedron pp. 25-26, with photo and 5 cm scale; no dimensions in the text). Guggenberger's 'before 1913' matches the end of the RLK excavations in 1912. | related_objects: Arloff (Kr. Euskirchen) bronze icosahedron with corner knobs, RLM Bonn Inv. 53,356 (Faust 2003). Not a dodecahedron, so not included. Greiner 1996 notes that a supposed find from Pfünz (Oldenstein 1982, 23) is not a dodecahedron. No post-2021 German finds found online. Guggenberger 2024 extends his list to no.134, but I couldn't access it.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4769,7 +4848,8 @@
 "https://commons.wikimedia.org/wiki/File:Top_or_Topic_(CC,_Maastricht),_dodeca%C3%ABderfragmenten_uit_Maastricht.jpg",
 "https://commons.wikimedia.org/wiki/File:2022_Maastricht,_Centre_C%C3%A9ramique_(25)_1.jpg"
 ],
-"notes": "LIST ERROR (confirmed): Guggenberger gives the country as B (Belgium), but Maastricht is in Limburg, NETHERLANDS. The piece is in Centre Céramique Maastricht and came from the Maastricht A2 tunnel works. It was reconstructed from 18 fragments, with a 3D-printed reconstruction on display. Height 8.1 cm is from a Commons photo caption, which gives exactly the same value as the Tongeren piece's caption, so treat it as unreliable. With/without knobs is not stated."
+"notes": "LIST ERROR (confirmed): Guggenberger gives the country as B (Belgium), but Maastricht is in Limburg, NETHERLANDS. The piece is in Centre Céramique Maastricht and came from the Maastricht A2 tunnel works. It was reconstructed from 18 fragments, with a 3D-printed reconstruction on display. Height 8.1 cm is from a Commons photo caption, which gives exactly the same value as the Tongeren piece's caption, so treat it as unreliable. With/without knobs is not stated.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4810,7 +4890,8 @@
 "https://the-past.com/current-archaeology/429/feature/a-multi-sided-story-examining-the-norton-disney-dodecahedron-in-its-wider-context/",
 "https://www.sav.sk/journals/uploads/0128234503_Dragonidesova.pdf"
 ],
-"notes": "PAS: height 80 mm with knobs / 70 mm without; width 86 mm with knobs / 75 mm without; 254 g (the county council gives 245 g). PAS says it is the first find from the Midlands and the 10th dodecahedron on PAS; press reports call it the 33rd from Britain. Hole diameters not published in the sources read. Also published as Parker & Tipper 2025, ARA News 53, 31-3 (not read)."
+"notes": "PAS: height 80 mm with knobs / 70 mm without; width 86 mm with knobs / 75 mm without; 254 g (the county council gives 245 g). PAS says it is the first find from the Midlands and the 10th dodecahedron on PAS; press reports call it the 33rd from Britain. Hole diameters not published in the sources read. Also published as Parker & Tipper 2025, ARA News 53, 31-3 (not read).",
+"condition_class": "complete"
 }
 },
 {
@@ -4838,7 +4919,8 @@
 "https://web.archive.org/web/20250214210543/https://ggat.org.uk/cms/2022/07/07/dodecahedron_cardiff/",
 "https://finds.org.uk/database/artefacts/record/id/1169562"
 ],
-"notes": "Missing from Guggenberger's list (found in 2006, publicised by GGAT in 2022). PAS NMGW-063819 calls it 'a complete dodecahedron found during excavations at Cardiff Castle in 2006... now housed in National Museum Cardiff'. No measurements published online."
+"notes": "Missing from Guggenberger's list (found in 2006, publicised by GGAT in 2022). PAS NMGW-063819 calls it 'a complete dodecahedron found during excavations at Cardiff Castle in 2006... now housed in National Museum Cardiff'. No measurements published online.",
+"condition_class": "complete"
 }
 },
 {
@@ -4874,6 +4956,7 @@
 "https://finds.org.uk/database/artefacts/record/id/1169562"
 ],
 "notes": "New find after 2021. Fragment: an edge piece where four faces meet; 33.4 x 24.5 x 11.6 mm; 7.73 g. Holes 9.4 mm and c.22.6 mm (internal diameters). knob_count = surviving knobs.",
+"condition_class": "fragment",
 "max_hole": 22.6
 }
 },
@@ -4911,6 +4994,7 @@
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
 "notes": "Missing from Guggenberger's Jan 2021 list. 'Broken and damaged'; overall diameter 40 mm (width_mm); hole_diameters_mm gives only the smallest and largest. Very small and with pellet borders, so atypical. Finder was applying for an export licence (PAS).",
+"condition_class": "damaged",
 "max_hole": 9
 }
 },
@@ -4945,7 +5029,8 @@
 "https://finds.org.uk/database/artefacts/record/id/719549",
 "https://web.archive.org/web/20220422131242/https://finds.org.uk/database/search/results/objecttype/dodecahedron/format/json"
 ],
-"notes": "Missing from Guggenberger's list. PAS identification is only 'Possibly' a dodecahedron: one corner with a large globular knob; 25 x 20 x 36 mm; 34.51 g. Not the same as No.101 'near Bristol' (found before 1999). related_objects: PAS also cites PUBLIC-959804 as a dodecahedron record, but I could not open it or match it to a list entry (possibly Odell, No.116). Barbaricum fragments from Chotin and Hurbanovo (Slovakia) belong to another region."
+"notes": "Missing from Guggenberger's list. PAS identification is only 'Possibly' a dodecahedron: one corner with a large globular knob; 25 x 20 x 36 mm; 34.51 g. Not the same as No.101 'near Bristol' (found before 1999). related_objects: PAS also cites PUBLIC-959804 as a dodecahedron record, but I could not open it or match it to a list entry (possibly Odell, No.116). Barbaricum fragments from Chotin and Hurbanovo (Slovakia) belong to another region.",
+"condition_class": "fragment"
 }
 },
 {
@@ -4976,7 +5061,8 @@
 "https://www.viabelgica.nl/tongeren-krijgt-er-een-stukje-dodecaeder-bij/",
 "https://archaeology.org/news/2023/01/30/230201-belgium-roman-dodecahedron/"
 ],
-"notes": "Found 2021, announced 10 Jan 2023. The fragment is c. 2 cm (Via Belgica) from a dodecahedron originally 5-6 cm. Findspot conflict: Onroerend Erfgoed and Via Belgica say Kortessem, while the Gallo-Romeins Museum says Overrepen (Tongeren). The two places are adjacent. Museum image files are named IBR2021-09, possibly a find registration number."
+"notes": "Found 2021, announced 10 Jan 2023. The fragment is c. 2 cm (Via Belgica) from a dodecahedron originally 5-6 cm. Findspot conflict: Onroerend Erfgoed and Via Belgica say Kortessem, while the Gallo-Romeins Museum says Overrepen (Tongeren). The two places are adjacent. Museum image files are named IBR2021-09, possibly a find registration number.",
+"condition_class": "fragment"
 }
 },
 {
@@ -5005,7 +5091,8 @@
 "https://jagodina.museum/en/?p=17640",
 "https://www.sav.sk/journals/uploads/0128234503_Dragonidesova.pdf"
 ],
-"notes": "Surviving length 3.5 cm. Published by M. Vujović 2021 (Recueil du Musée National de Belgrade XXV-1; also Instrumentum 54, 2021, 37-40). Called the most southerly and easterly (southeasternmost) specimen. The museum dates it 2nd/3rd c. by type, not context, so dates are left null. find_context 'stray_detector' stands for an accidental/stray find; detector use is not stated."
+"notes": "Surviving length 3.5 cm. Published by M. Vujović 2021 (Recueil du Musée National de Belgrade XXV-1; also Instrumentum 54, 2021, 37-40). Called the most southerly and easterly (southeasternmost) specimen. The museum dates it 2nd/3rd c. by type, not context, so dates are left null. find_context 'stray_detector' stands for an accidental/stray find; detector use is not stated.",
+"condition_class": "fragment"
 }
 },
 {
@@ -5031,7 +5118,8 @@
 "sources": [
 "https://www.sav.sk/journals/uploads/0128234503_Dragonidesova.pdf"
 ],
-"notes": "Found 2002, first published 2025 (Dragonidesová, Študijné zvesti AÚ SAV Suppl. 3, 29-36), so it is not in Guggenberger's list. The site is outside the empire, and the fragments are interpreted as scrap for remelting. 'villa_rural' stands in for a native rural settlement."
+"notes": "Found 2002, first published 2025 (Dragonidesová, Študijné zvesti AÚ SAV Suppl. 3, 29-36), so it is not in Guggenberger's list. The site is outside the empire, and the fragments are interpreted as scrap for remelting. 'villa_rural' stands in for a native rural settlement.",
+"condition_class": "fragment"
 }
 },
 {
@@ -5061,6 +5149,7 @@
 "https://www.sav.sk/journals/uploads/0128234503_Dragonidesova.pdf"
 ],
 "notes": "Corner fragment with one knob. The hole estimate is c. 1.4 cm. Discovery year not stated; published 2025 (Dragonidesová). Not in Guggenberger's list. related_objects: none added. The Arloff icosahedron is excluded per the brief. No new PAN (Netherlands) dodecahedron record was found online, and no post-2021 finds were found for CH, AT, HU or LU.",
+"condition_class": "fragment",
 "max_hole": 14
 }
 }

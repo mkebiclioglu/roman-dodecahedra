@@ -16,7 +16,7 @@ CONTEXTS = {"settlement_town", "vicus", "military", "villa_rural", "grave", "hoa
 PRECISION = {"exact", "site", "town", "region", "none"}
 FIELDS = ["uid", "g_no", "name", "country", "place", "year_discovered", "type", "lat", "lon", "coord_precision",
           "coord_source", "ancient_site", "find_context", "context_notes", "date_from", "date_to", "date_basis",
-          "date_kind", "height_mm", "width_mm", "weight_g", "hole_diameters_mm", "hole_pairs", "knob_count", "decoration", "condition",
+          "date_kind", "height_mm", "width_mm", "weight_g", "hole_diameters_mm", "hole_pairs", "knob_count", "decoration", "condition", "condition_class", "possible_duplicate_of",
           "material_notes", "museum", "inventory_no", "pas_id", "image_url", "sources", "notes"]
 
 
@@ -92,6 +92,24 @@ def apply_nouwen(row, n, xw, problems):
     row["sources"] = row["sources"] + [NOUWEN_SRC.format(n=n["n_no"])]
 
 
+# Possible duplicates flagged in the literature (Greiner 1996; per-object research notes)
+POSSIBLE_DUPLICATES = {"G59": "G71", "G71": "G59", "G72": "G73", "G73": "G72"}
+
+
+def condition_class(text):
+    """Normalise free-text condition (English or Nouwen's German) to complete/damaged/fragment."""
+    t = (text or "").lower()
+    if not t:
+        return None
+    if re.search(r"fragment|3/4|nur (noch|mehr|eine)|only .* (faces|sides)|half", t):
+        return "fragment"
+    if re.search(r"damag|beschädig|gebrochen|broken|missing|corrod|korrod|dent", t):
+        return "damaged"
+    if re.search(r"complete|intakt|^gut|intact|good", t):
+        return "complete"
+    return None
+
+
 def main():
     base = {int(r["g_no"]): r for r in csv.DictReader(open(CAT / "guggenberger.csv"))}
     enrich, extra, problems = {}, [], []
@@ -129,6 +147,9 @@ def main():
                      "place": e.get("place") or e.get("name"), "year_discovered": e.get("year_discovered"),
                      "type": e.get("type"), **clean(e, problems)})
 
+    for r in rows:
+        r["condition_class"] = condition_class(r.get("condition"))
+        r["possible_duplicate_of"] = POSSIBLE_DUPLICATES.get(r["uid"])
     with open(CAT / "dodecahedra.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()

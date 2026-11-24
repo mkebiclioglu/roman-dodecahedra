@@ -36,7 +36,7 @@
    "status": "tested",
    "effect": "mixed",
    "n": 61,
-   "observed": "mixed: 9/61 known contexts are graves, hoards or sanctuaries (15%). military 17, settlement_town 17, vicus 7, grave 6, villa_rural 5, river_water 3, bath 2, hoard 2, workshop 1, sanctuary_temple 1"
+   "observed": "mixed: 9/61 known contexts are graves, hoards or sanctuaries (15%). settlement_town 17, military 17, vicus 7, grave 6, villa_rural 5, river_water 3, hoard 2, bath 2, sanctuary_temple 1, workshop 1"
   },
   "T6_latitude": {
    "status": "tested",

@@ -1,6 +1,6 @@
 # Roman dodecahedra: an open dataset and hypothesis tests
 
-**Map: https://mkebiclioglu.github.io/roman-dodecahedra/**
+**Map: https://mkebiclioglu.github.io/roman-dodecahedra/** · **Dataset: https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra**
 
 Gallo-Roman bronze dodecahedra (2nd–4th c. AD, ~130 known) have no agreed function. This repo compiles a sourced per-object dataset and tests 25 proposed explanations against it: where the objects were found, in what contexts, when, and how their holes are sized. The results go on an interactive map.
 
@@ -32,4 +32,4 @@ Derived layers in `data/layers/` that come from AWMC are released under ODbL 1.0
 - **Roman units:** whether holes follow Roman units can't be tested with this data (see `revisions` in `analysis/hypotheses.json`).
 - **Scores:** no hypothesis is consistent with all of its predictions. 19 of 25 are contradicted. The sun-calendar, astronomical, sceptre-finial, temple-object, druidic-insignia and showpiece ideas come out "mixed".
 
-Rebuild: `uv run python scripts/build_catalogue.py && uv run python analysis/run_tests.py`. The map is deployed from `site/` by `.github/workflows/pages.yml`.
+Rebuild: `uv run python scripts/build_catalogue.py && uv run python analysis/run_tests.py`. Hugging Face export: `uv run --with pyarrow==26.0.0 python scripts/export_hf.py hf_export`. The map is deployed from `site/` by `.github/workflows/pages.yml`.
