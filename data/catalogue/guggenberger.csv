@@ -1,0 +1,130 @@
+g_no,name,place_raw,provenance_known,country,year_discovered_raw,type
+1,Antwerpen,unknown,False,,before 1992,1a
+2,Bassenge,"Bassenge, Luik, B",True,BE,1888/1889,1a
+3,Rumst,"Rumst, Antwerpen, B",True,BE,before 1992,1a
+4,Tongeren,"Tongeren, Limburg, B",True,BE,1939,4
+5,Bachem,"Frechen (Bachem), Nordrhein-Westfalen, D",True,DE,before 1909,1a
+6,Bad Cannstatt 1,"Stuttgart (Bad Cannstatt), Baden-Württemberg, D",True,DE,1936,1a
+7,Bonn 1,"Bonn (Römerstraße), Nordrhein-Westfalen, D",True,DE,before 1992,1a
+8,Bonn 2,"Bonn (Wickelshof), Nordrhein-Westfalen, D",True,DE,before 1991,3a
+9,Braunschweig,unknown,False,,before 1891,1a
+10,Feldberg,"Glashütten (Kronberg, Kleiner Feldberg), Hessen, D",True,DE,1892,1a
+11,Gellep,"Krefeld (Gellep), Nordrhein-Westfalen, D",True,DE,1966,1a
+12,Heddernheim,"Frankfurt a. M. (Heddernheim), Hessen, D",True,DE,1964,1a
+13,Heidesheim,"Ingelheim a. Rh. (Heidesheim), Rheinland-Pfalz, D",True,DE,before 1895,1b
+14,Heyerhof,"Albisheim Pfrimm (Heyerhof), Rheinland-Pfalz, D",True,DE,before 1919,1a
+15,Köngen,"Köngen, Baden-Württemberg, D",True,DE,1783/1784,1a
+16,Mainz 1,"Mainz (NW Pavillon V Städt. Krankenanstalten), Rheinland-Pfalz, D",True,DE,1910,1a
+17,Mainz 2,unknown (Germany?),False,DE,before 1890,?
+18,Mombach,"Mainz (Mombach), Rheinland-Pfalz, D",True,DE,before 1892,1a
+19,München,unknown (Germany?),False,DE,before 1991,?
+20,Pfofeld,"Pfofeld, Bayern, D",True,DE,before 1933,1a
+21,Schwarzenacker,"Homburg (Schwarzenacker), Saarland, D",True,DE,1980,1a
+22,Trier 1,"Trier (river Mosel), Rheinland-Pfalz, D",True,DE,before 1820,1a
+23,Trier 2,"Trier (Nikolausstraße), Rheinland-Pfalz, D",True,DE,around 1902,?
+24,Wannweil,"Wannweil, Baden-Württemberg, D",True,DE,before 1952,?
+25,Wiesbaden,"Wiesbaden, Hessen, D",True,DE,before 1878,1a
+26,Zell,"Zell, Rheinland-Pfalz, D",True,DE,before 1985,?
+27,Zugmantel,"Taunusstein (Orlen, Zugmantel), Hessen, D",True,DE,before 1910,1a
+28,Ain,unknown (France?),False,FR,before 1907,?
+29,Arles,"Arles, Bouches-du-Rhône, F",True,FR,1939,1a
+30,Besançon,"Besançon, Doubs, F",True,FR,1863,1a
+31,Chalon-sur-Saône,unknown (France?),False,FR,before 1873,?
+32,Châtillon-sous-les-Côtes,"Châtillon-sous-les-Côtes, Meuse, F",True,FR,1861,1a
+33,Clémont,"Clémont, Cher, F",True,FR,1880,6
+34,Coulandon,"Coulandon, Cher, F",True,FR,around 1898,3b?
+35,Gambsheim,"Gambsheim, Bas-Rhin, F",True,FR,1988,1a
+36,Lapeyrouse-Mournay,"Lapeyrouse-Mournay, Drôme, F",True,FR,before 1873,1a
+37,Lyon 1,unknown (France?),False,FR,before 1855,3a
+38,Lyon 2,unknown (France?),False,FR,before 1873,1b
+39,Marseille,unknown (France?),False,FR,before 1992,?
+40,Membrey,"Membrey, Haute-Saône, F",True,FR,1847,2a
+41,Paris (Caylus),"Paris, F",True,FR,before 1759,?
+42,Paris (Cottel),unknown (France?),False,FR,before 1952,1a
+43,Paris (Courtot 1),unknown (France?),False,FR,before 1906,1a
+44,Paris (Courtot 1),unknown (France?),False,FR,before 1906,2a
+45,Paris (Durand 1),unknown (France?),False,FR,before 1825,1a
+46,Paris (Durand 2),unknown (France?),False,FR,before 1825,1a
+47,Pithiviers-le-Vieil,"Pithiviers-le-Vieil, Loiret, F",True,FR,1992,1a
+48,Poitiers 1,"Poitiers (rue de la Cathédrale), Vienne, F",True,FR,before 1882,1a
+49,Poitiers 2,"Poitiers (Blossac), Vienne, F",True,FR,1837,1a
+50,Reims,"Reims, Marne, F",True,FR,before 1882,1a
+51,Rouen 1,unknown (France?),False,FR,before 1893,1a
+52,Rouen 2,unknown (France?),False,FR,before 1893,1a
+53,Saint Parize-le-Châtel,"Saint Parize-le-Châtel, Nièvre, F",True,FR,1906,3b
+54,Saint Révérien,"Saint Révérien, Nièvre, F",True,FR,before 1907,1a
+55,Savigny-sous-Malain,"Savigny-sous-Malain, Nièvre, F",True,FR,1948,2a
+56,Strasbourg,unknown (France?),False,FR,around 1860,1b
+57,Troyes,"Troyes, Aube, F",True,FR,1842,1a
+58,Vienne,"Vienne, Isère, F",True,FR,before 1964,1a
+59,Aston,"Aston, Hertfordshire, England, GB",True,GB,before 1739,?
+60,Carmarthen,"Carmarthen, Carmarthenshire, Wales, GB",True,GB,1768,5a
+61,Corbridge,"Corbridge, Northumberland, England, GB",True,GB,before 1985,6?
+62,Fishguard,"Fishguard, Pembrokeshire, Wales, GB",True,GB,before 1846,5a
+63,Goodrich Castle,"Goodrich (Goodrich Castle), Herefordshire, England, GB",True,GB,before 1878,5b
+64,Kenchester 1,"Kenchester (Credenhill), Herefordshire, England, GB",True,GB,before 1992,6?
+65,London 1,"London (Cornhill), England, GB",True,GB,1927,1b
+66,London 2,"London (Victoria Embankment), England, GB",True,GB,1912,1a
+67,London 3,unknown (England?),False,GB,before 1877,1a
+68,Lydney,"Lydney, Gloucestershire, England, GB",True,GB,1928/1929,1a
+69,South Shields,"South Shields, Tyne and Wear, England, GB",True,GB,before 1900,1a
+70,Newcastle,"Newcastle upon Tyne, Tyne and Wear, England, GB",True,GB,1990,1a
+71,Stevenage,"Stevenage, Hertfordshire, England, GB",True,GB,?,?
+72,Dalheim,"Dalheim, Remich, L",True,LU,before 1899,1a
+73,Luxemburg 1,"Dalheim?, Remich?, L",False,LU,before 1900,1a
+74,Luxemburg 2,"Dalheim?, Remich?, L",False,LU,before 1900,1a
+75,Elst,"Elst, Gelderland, NL",True,NL,1875,2a
+76,Hartwerd,"Wonseradeed (Hartwerd), Friesland, NL",True,NL,before 1874,1a
+77,Nijmegen 1,"Nijmegen (river Waal), Gelderland, NL",True,NL,1873,1a
+78,Carnuntum 1,"Bad Deutsch-Altenburg (Burgfeld), Niederösterreich, A",True,AT,before 1892,1a
+79,Carnuntum 2,"Petronell-Carnuntum (Tiergarten), Niederösterreich, A",True,AT,1901,1a
+80,Carnuntum 3,"Bad Deutsch-Altenburg (Burgfeld), Niederösterreich, A",True,AT,1901,1a
+81,Hof,"Hof, Niederösterreich, A",True,AT,around 1830,3a
+82,Augst 1,"Augst or Kaiseraugst, CH",True,CH,before 1763,1a
+83,Augst 2,"Augst (Kiesgrube Kastelen), Basel-Landschaft, CH",True,CH,1929,1a
+84,Augst 3,"Kaiseraugst (Rheinthermen), Aargau, CH",True,CH,1974,1a
+85,Augst 4,"Augst (Steinler), Basel-Landschaft, CH",True,CH,1961,3a
+86,Avenches,"Avenches, Vaud, CH",True,CH,1882,1a
+87,Basel,"Basel, Basel-Stadt, CH",True,CH,1982,1a
+88,Oensingen,"Oensingen, Solothurn, CH",True,CH,1862,2a
+89,Radelfingen,"Radelfingen, Bern, CH",True,CH,before 1888,2a
+90,Windisch,"Windisch, Aargau, CH",True,CH,before 1861,2b
+91,Zürich,"Zürich, Zürich, CH",True,CH,1870,1a
+92,Brigetio,"Komárom (Szöny), Komárom-Esztergom, HUN",True,HU,before 1979,1a
+93,West Wickham,"West Wickham, Cambridgeshire, England, GB",True,GB,before 1994,1a
+94,Wien (Dorotheum),unknown (Austria?),False,AT,before 1996,6
+95,Bordeaux,"Bordeaux, Gironde, F",True,FR,1995,1a
+96,Nebersdorf,"Großwarasdorf (Nebersdorf), Burgenland, A",True,AT,1973,1a
+97,Goeblingen,"Nospelt (Goeblingen / Goeblange), L",True,LU,1998,1a
+98,Jublains,"Jublains, Mayenne, F",True,FR,1995,1a
+99,Enns 1,"Enns, Oberösterreich, A",True,AT,1971,1a
+100,Enns 2,"Enns, Oberösterreich, A",True,AT,1992,1a?
+101,Bristol,"near Bristol, England, GB",True,GB,before 1999,1a
+102,Didam,"Didam-Kollenburg, Gelderland, NL",True,NL,1998,1a
+103,Nijmegen 2,"Nijmegen, Gelderland, NL",True,NL,before 2001,?
+104,Nijmegen 3,"Nijmegen, Gelderland, NL",True,NL,before 2001,?
+105,Trier 3,"Trier, Rheinland-Pfalz, D",True,DE,1999,1a
+106,Trier 4,"Trier, Rheinland-Pfalz, D",True,DE,2003,1a
+107,Kenchester 2,"Kenchester, Herefordshire, England, GB",True,GB,before 1944,?
+108,South Leigh 1,"South Leigh (Gill Mill), Oxfordshire, England, GB",True,GB,before 2012,?
+109,South Leigh 2,"South Leigh (Gill Mill), Oxfordshire, England, GB",True,GB,before 2012,1a
+110,Paris,"north of Paris, F",True,FR,around 1996/1999,1a
+111,Sens,"near Sens, Yonne, F",True,FR,before 2012,1a
+112,Cléry-sur-Somme,"Cléry-sur-Somme, Hauts-de-France, F",True,FR,2010,1a
+113,France 1,unknown (France),False,FR,before 2008,1a
+114,Wetwang,"Wetwang, East Riding of Yorkshire, England, GB",True,GB,2008,2b?
+115,Compton,"Compton, Surrey, England, GB",True,GB,2009,6
+116,Odell,"Odell, Bedfordshire, England, GB",True,GB,before 2013,?
+117,Romford,"Romford, Greater London, England, GB",True,GB,1987,1a
+118,Much Hadham,"Much Hadham, Hertfordshire, England, GB",True,GB,2018,1a?
+119,Stockbridge,"Stockbridge, Hampshire, England, GB",True,GB,2018,1a
+120,Stamford Bridge,"Stamford Bridge, East Riding of Yorkshire, England, GB",True,GB,before 2019,1a
+121,Devizes,"near Devizes, Wiltshire, England, GB",True,GB,before 2015,6?
+122,Gloucester,"near Gloucester, Gloucestershire, England, GB",True,GB,2017,?
+123,Bad Cannstatt 2,"Stuttgart (Bad Cannstatt), Baden-Württemberg, D",True,DE,2013,1a
+124,Bonn 3,"Bonn (Bonn-Castell), Nordrhein-Westfalen, D",True,DE,before 2015,1a
+125,Niederbieber,"Neuwied (Niederbieber), Rheinland-Pfalz, D",True,DE,before 1913,1a
+126,Limerick,unknown (not Ireland),False,,before 1985,1a
+127,France 2,"Grand Est?, F",False,FR,before 2020,1a
+128,Marne,"département de la Marne, F",True,FR,before 2005,1a
+129,Maastricht,"Maastricht, Limburg, B",True,BE,2010,1a
