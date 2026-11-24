@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman dodecahedra: finds, context and 25 hypotheses</title>
+<meta name="description" content="Interactive map of Gallo-Roman bronze dodecahedra with Roman roads, forts, sanctuaries and statistical tests of 25 proposed functions.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 29,11 24,27 8,27 3,11' fill='%238a3b12'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23faf7f0'/%3E%3C/svg%3E">
+</head>
+<body>
+<aside id="panel">
+  <header>
+    <h1>Roman dodecahedra</h1>
+    <p class="lede"><span id="n-objects">…</span> hollow bronze dodecahedra, 2nd–4th c. AD. None is mentioned in any ancient text. This map overlays the finds on the Roman world and scores 25 proposed explanations against where they turn up.</p>
+  </header>
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="layers">Layers</button>
+    <button role="tab" aria-selected="false" data-tab="hypotheses">Hypotheses</button>
+    <button role="tab" aria-selected="false" data-tab="object">Object</button>
+    <button role="tab" aria-selected="false" data-tab="about">About</button>
+  </nav>
+
+  <section id="tab-layers" class="tab">
+    <h2>Dodecahedra</h2>
+    <label class="row"><input type="checkbox" data-layer="dodeca" checked> Finds, coloured by context</label>
+    <div id="context-legend" class="legend"></div>
+    <label class="row"><input type="checkbox" id="hide-imprecise"> Hide finds located only to region or unknown</label>
+    <label class="row">Size by
+      <select id="size-by"><option value="none">nothing</option><option value="width_mm">overall width</option><option value="max_hole">largest hole</option></select>
+    </label>
+
+    <h2>Roman world <small>(Pleiades, AWMC)</small></h2>
+    <div id="site-classes"></div>
+    <label class="row"><input type="checkbox" data-layer="density"> Density of all Roman sites (the "where people dig" baseline)</label>
+    <label class="row"><input type="checkbox" data-layer="roads" checked> Roads</label>
+    <label class="row"><input type="checkbox" data-layer="walls" checked> Frontier walls</label>
+    <label class="row"><input type="checkbox" data-layer="provinces" checked> Provinces c. AD 200</label>
+    <label class="row"><input type="checkbox" data-layer="peoples"> Peoples and tribes (labels)</label>
+
+    <h2>Base map</h2>
+    <label class="row"><input type="radio" name="base" value="dare" checked> Roman Empire (DARE)</label>
+    <label class="row"><input type="radio" name="base" value="none"> Plain</label>
+  </section>
+
+  <section id="tab-hypotheses" class="tab" hidden>
+    <p class="hint">Each hypothesis was written down with its predictions <em>before</em> the data was compiled. Select one to see how its predictions fared and which layers matter for it.</p>
+    <div id="hyp-filter" class="chips"></div>
+    <ol id="hyp-list"></ol>
+  </section>
+
+  <section id="tab-object" class="tab" hidden>
+    <p class="hint" id="object-empty">Click a find on the map.</p>
+    <div id="object-card"></div>
+  </section>
+
+  <section id="tab-about" class="tab" hidden>
+    <p>Object list: M. Guggenberger, <a href="http://saegewerk.org/laboratory/dodekaeder-dodecahedron/">Complete List of Finds No.1–129</a> (2021), plus later finds. It is enriched with find context, coordinates and measurements, each one sourced per object.</p>
+    <p>Roman sites and peoples: <a href="https://pleiades.stoa.org">Pleiades</a> (CC BY). Roads, walls and provinces: <a href="https://github.com/AWMC/geodata">AWMC</a> (ODbL). Base map: <a href="https://dh.gu.se/dare/">DARE</a>, Johan Åhlfeldt (CC BY 4.0).</p>
+    <p><strong>Read with care.</strong> The map shows where objects were <em>found and reported</em>, which tracks modern excavation and metal-detecting laws as much as Roman use. The tests compare finds against the distribution of all known Roman sites to reduce that bias, but with about 130 objects they can rank explanations, not prove one.</p>
+    <p>Data, code and pre-registered predictions: <a href="https://github.com/mkebiclioglu/roman-dodecahedra">github.com/mkebiclioglu/roman-dodecahedra</a></p>
+  </section>
+</aside>
+
+<main id="map" aria-label="Map of dodecahedron finds"></main>
+
+<div id="timebar">
+  <div class="timebar-row">
+    <label for="year">Show finds dated around <output id="year-out">all dates</output></label>
+    <input type="range" id="year" min="100" max="420" step="5" value="420" aria-describedby="year-hint">
+    <label class="row"><input type="checkbox" id="show-undated" checked> include undated</label>
+  </div>
+  <div id="events" aria-hidden="true"></div>
+  <p id="year-hint" class="hint">Slide to the far right to show every find. Each dated find stays visible while the year falls within its dating range (±25 years).</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.js" integrity="sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL" crossorigin="anonymous"></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>

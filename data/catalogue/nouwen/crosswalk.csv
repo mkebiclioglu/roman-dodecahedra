@@ -1,0 +1,76 @@
+g_no,n_no,match_basis,context,date_from,date_to,date_basis
+2,1,place+year,grave,101,300,"Nouwen 1993: necropolis not later than 3rd c."
+3,2,place,,,,
+4,3,place+year,,201,400,"Nouwen 1993: 3rd-4th c. (outside town wall, possibly a grave)"
+6,4,place+year,,,,
+5,5,place,grave,175,250,"Nouwen 1993: late 2nd-first half 3rd c. from grave goods (stone-cist grave)"
+7,7,place (Römerstraße),military,,,
+8,6,place (Wickelshof),military,,,
+9,8,museum (Braunschweig),,,,
+10,9,place,military,160,260,"Nouwen 1993: found inside the fort, occupied 160-260"
+11,12,place+year,grave,325,375,"Nouwen 1993: rich female grave 3040, mid-4th c."
+13,10,place,stray_detector,,,
+14,15,place,grave,,,
+15,11,place+year,,,,
+16,13,place+year,workshop,,,
+17,14,place + dealer note,,,,
+18,16,place,,,,
+21,17,place+year,sanctuary_temple,,,
+22,19,place (river Mosel),river_water,,,
+25,20,place,,,,
+27,21,place,military,,,
+28,32,place (Ain),,,,
+29,33,place+year,bath,301,400,"Nouwen 1993: caldarium of the Constantinian baths, 4th c."
+30,34,place+year,settlement_town,,,
+32,35,place+year,military,301,400,"Nouwen 1993: in the late fort with coins incl. Tetricus; 'possibly 4th c.'"
+33,36,place+year,stray_detector,,,
+34,37,place+year,,,,
+35,38,place+year,villa_rural,101,400,"Nouwen 1993: demolition layer of a (probable) villa, 2nd-4th c."
+36,39,place+year,,,,
+37,28,museum Lyon BR.878 (Comarmoud 1855),,,,
+38,29,museum Lyon BR.463,,,,
+39,40,place,,,,
+40,41,place+year,bath,301,400,"Nouwen 1993: baths destroyed in the course of the 4th c."
+41,42,Caylus bibliography,,,,
+42,23,museum MAN (Picard 1963 only; assignment by elimination),,,,
+43,24,museum MAN + Saint-Venant 1907 no.32 (Courtot; order assumed),,,,
+44,25,museum MAN + Saint-Venant 1907 no.33 (Courtot; order assumed),,,,
+45,26,Louvre ED 4270 (Durand collection),,,,
+46,27,Louvre ED 4271 (Durand collection),,,,
+48,43,place,settlement_town,,,
+49,44,place+year,grave,,,
+50,45,place,settlement_town,,,
+51,30,museum Rouen,,,,
+52,31,museum Rouen R91-150,,,,
+53,46,place,hoard,375,400,"Nouwen 1993: coin hoard, end of 4th c. (coins partly inside the dodecahedron)"
+54,47,place,,301,400,"Nouwen 1993: Roman ruins, Forêt de Compierre; coins none later than end of 4th c."
+55,48,place+year,stray_detector,,,
+56,49,place (Strasbourg),,,,
+57,50,place+year,settlement_town,,,
+58,51,place,,,,
+59,54,place+year,,,,
+60,55,place+year,settlement_town,,,
+61,56,place,,,,
+62,57,place,,,,
+63,58,place,,,,
+64,59,place,settlement_town,,,
+65,60,place,,,,
+66,61,place,,,,
+68,62,place,,,,
+69,64,place,military,,,
+70,63,place,military,270,400,"Excavation report (via GB enrichment): late 3rd c. or later; Nouwen 1993: 2nd-3rd c. fort context disturbed in 4th c."
+71,53,place,,,,
+75,66,place,,,,
+76,67,place,,,,
+77,68,place (river Waal),river_water,,,
+78,69,place (legionary fortress),military,,,
+81,65,place (Hof am Leithaberge; Nouwen's 'Jugoslawien' is an error),,,,
+82,72,place+year,,,,
+84,71,place (height 28),,,,
+85,70,place+year,settlement_town,30,110,"Nouwen 1993: insula 29, AD 30-110 from associated pottery"
+86,73,year 1872 + 'terrain de Charmey' (Avenches),,,,
+88,74,place,,,,
+89,75,place,,,,
+90,76,place (legionary fortress),military,,,
+91,77,place (river Limmat),river_water,,,
+92,52,place,,,,

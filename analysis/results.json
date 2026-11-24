@@ -1,0 +1,1259 @@
+{
+ "generated": "2026-11-23",
+ "n_objects": 138,
+ "n_located": 112,
+ "n_baseline_sites": 2505,
+ "tests": {
+  "T1_military": {
+   "status": "tested",
+   "effect": "0",
+   "n": 112,
+   "p": 0.186,
+   "observed": "26% of finds within 5 km of a fort vs 32% of Roman sites (p=0.186); 10 km: 39% vs 37% (p=0.667)"
+  },
+  "T2_sanctuary": {
+   "status": "tested",
+   "effect": "0",
+   "n": 112,
+   "p": 0.9272,
+   "observed": "11% of finds within 5 km of a sanctuary vs 10% of Roman sites (p=0.927); 10 km: 19% vs 15% (p=0.345)"
+  },
+  "T4_urban": {
+   "status": "tested",
+   "effect": "0",
+   "n": 112,
+   "p": 0.5552,
+   "observed": "50% of finds within 5 km of a town vs 47% of Roman sites (p=0.555); 10 km: 60% vs 59% (p=0.958)"
+  },
+  "T3_roads": {
+   "status": "tested",
+   "effect": "0",
+   "n": 112,
+   "p": 0.062,
+   "observed": "median 1.3 km to a known road vs 1.7 km for Roman sites (p=0.062)"
+  },
+  "T5_context": {
+   "status": "tested",
+   "effect": "mixed",
+   "n": 61,
+   "observed": "mixed: 9/61 known contexts are graves, hoards or sanctuaries (15%). military 17, settlement_town 17, vicus 7, grave 6, villa_rural 5, river_water 3, bath 2, hoard 2, workshop 1, sanctuary_temple 1"
+  },
+  "T6_latitude": {
+   "status": "tested",
+   "effect": "+",
+   "n": 37,
+   "robustness": [
+    "without AT: ρ=-0.40 p=0.015",
+    "without BE: ρ=-0.39 p=0.020",
+    "without CH: ρ=-0.39 p=0.029",
+    "without DE: ρ=-0.44 p=0.020",
+    "without FR: ρ=-0.61 p=0.001",
+    "without GB: ρ=-0.26 p=0.161",
+    "without NL: ρ=-0.33 p=0.053",
+    "averaged per 0.5° cell (n=32): ρ=-0.41 p=0.019"
+   ],
+   "observed": "pattern: Spearman ρ=-0.40 (p=0.014) for hole ratio, ρ=-0.08 (p=0.661) for mean hole/height, n=37",
+   "chart": {
+    "title": "Largest ÷ smallest hole vs latitude",
+    "x_label": "latitude °N",
+    "y_label": "ratio",
+    "fit": {
+     "a": 6.338444580597305,
+     "b": -0.08187891594393001
+    },
+    "points": [
+     {
+      "uid": "G2",
+      "x": 50.76,
+      "y": 1.89,
+      "label": "Bassenge"
+     },
+     {
+      "uid": "G4",
+      "x": 50.78,
+      "y": 2.55,
+      "label": "Tongeren"
+     },
+     {
+      "uid": "G5",
+      "x": 50.9,
+      "y": 2.53,
+      "label": "Bachem"
+     },
+     {
+      "uid": "G6",
+      "x": 48.81,
+      "y": 2.86,
+      "label": "Bad Cannstatt 1"
+     },
+     {
+      "uid": "G8",
+      "x": 50.75,
+      "y": 2.12,
+      "label": "Bonn 2"
+     },
+     {
+      "uid": "G10",
+      "x": 50.23,
+      "y": 2.0,
+      "label": "Feldberg"
+     },
+     {
+      "uid": "G11",
+      "x": 51.33,
+      "y": 2.02,
+      "label": "Gellep"
+     },
+     {
+      "uid": "G13",
+      "x": 50.0,
+      "y": 2.25,
+      "label": "Heidesheim"
+     },
+     {
+      "uid": "G14",
+      "x": 49.64,
+      "y": 2.0,
+      "label": "Heyerhof"
+     },
+     {
+      "uid": "G18",
+      "x": 50.02,
+      "y": 3.43,
+      "label": "Mombach"
+     },
+     {
+      "uid": "G21",
+      "x": 49.28,
+      "y": 3.05,
+      "label": "Schwarzenacker"
+     },
+     {
+      "uid": "G30",
+      "x": 47.24,
+      "y": 2.75,
+      "label": "Besançon"
+     },
+     {
+      "uid": "G33",
+      "x": 47.57,
+      "y": 2.07,
+      "label": "Clémont"
+     },
+     {
+      "uid": "G35",
+      "x": 48.69,
+      "y": 1.8,
+      "label": "Gambsheim"
+     },
+     {
+      "uid": "G36",
+      "x": 45.32,
+      "y": 2.78,
+      "label": "Lapeyrouse-Mournay"
+     },
+     {
+      "uid": "G40",
+      "x": 47.59,
+      "y": 2.33,
+      "label": "Membrey"
+     },
+     {
+      "uid": "G48",
+      "x": 46.58,
+      "y": 1.92,
+      "label": "Poitiers 1"
+     },
+     {
+      "uid": "G49",
+      "x": 46.57,
+      "y": 2.67,
+      "label": "Poitiers 2"
+     },
+     {
+      "uid": "G50",
+      "x": 49.27,
+      "y": 2.61,
+      "label": "Reims"
+     },
+     {
+      "uid": "G53",
+      "x": 46.85,
+      "y": 2.3,
+      "label": "Saint Parize-le-Châtel"
+     },
+     {
+      "uid": "G57",
+      "x": 48.3,
+      "y": 2.4,
+      "label": "Troyes"
+     },
+     {
+      "uid": "G58",
+      "x": 45.53,
+      "y": 1.78,
+      "label": "Vienne"
+     },
+     {
+      "uid": "G60",
+      "x": 51.86,
+      "y": 2.5,
+      "label": "Carmarthen"
+     },
+     {
+      "uid": "G62",
+      "x": 51.99,
+      "y": 1.43,
+      "label": "Fishguard"
+     },
+     {
+      "uid": "G63",
+      "x": 51.88,
+      "y": 1.0,
+      "label": "Goodrich Castle"
+     },
+     {
+      "uid": "G64",
+      "x": 52.08,
+      "y": 1.64,
+      "label": "Kenchester 1"
+     },
+     {
+      "uid": "G65",
+      "x": 51.51,
+      "y": 2.33,
+      "label": "London 1"
+     },
+     {
+      "uid": "G70",
+      "x": 54.97,
+      "y": 2.67,
+      "label": "Newcastle"
+     },
+     {
+      "uid": "G71",
+      "x": 51.9,
+      "y": 1.69,
+      "label": "Stevenage"
+     },
+     {
+      "uid": "G75",
+      "x": 51.92,
+      "y": 1.38,
+      "label": "Elst"
+     },
+     {
+      "uid": "G76",
+      "x": 53.07,
+      "y": 1.87,
+      "label": "Hartwerd"
+     },
+     {
+      "uid": "G78",
+      "x": 48.12,
+      "y": 2.99,
+      "label": "Carnuntum 1"
+     },
+     {
+      "uid": "G86",
+      "x": 46.88,
+      "y": 2.33,
+      "label": "Avenches"
+     },
+     {
+      "uid": "G88",
+      "x": 47.29,
+      "y": 3.0,
+      "label": "Oensingen"
+     },
+     {
+      "uid": "G89",
+      "x": 47.02,
+      "y": 2.74,
+      "label": "Radelfingen"
+     },
+     {
+      "uid": "G90",
+      "x": 47.48,
+      "y": 2.3,
+      "label": "Windisch"
+     },
+     {
+      "uid": "G91",
+      "x": 47.37,
+      "y": 2.94,
+      "label": "Zürich"
+     }
+    ]
+   }
+  },
+  "T7_units": {
+   "status": "inconclusive",
+   "effect": null,
+   "n": 632,
+   "observed": "Cannot be tested: 632 holes from 71 objects span only 1–3 units, so 'clustered at a unit' and 'most holes are ~14 mm' look the same. Quantogram p-values for reference: 9.25 mm p=1.000, 18.5 mm p=0.056, 12.3 mm p=0.000, 24.6 mm p=1.000. Guggenberger (1999) found no repeated calibres between objects."
+  },
+  "T8_size_spread": {
+   "status": "tested",
+   "effect": "0",
+   "n": 69,
+   "observed": "height 26–99 mm, CV=0.21 (moderate)"
+  },
+  "T9_extent": {
+   "status": "tested",
+   "effect": "nw",
+   "n": 115,
+   "observed": "99% of located finds in the north-western provinces; outside: Deonica (Serbia) 2021"
+  },
+  "T10_date": {
+   "status": "tested",
+   "effect": "flat",
+   "n": 27,
+   "observed": "18% of dated probability mass falls in AD 235–285 (uniform 150–400 would give 20%)",
+   "chart": {
+    "title": "Dated finds: probability mass per decade",
+    "x_label": "AD",
+    "y_label": "finds",
+    "points": [
+     {
+      "uid": "",
+      "x": 100,
+      "y": 1.25,
+      "label": "100s"
+     },
+     {
+      "uid": "",
+      "x": 110,
+      "y": 0.47,
+      "label": "110s"
+     },
+     {
+      "uid": "",
+      "x": 120,
+      "y": 0.38,
+      "label": "120s"
+     },
+     {
+      "uid": "",
+      "x": 130,
+      "y": 0.38,
+      "label": "130s"
+     },
+     {
+      "uid": "",
+      "x": 140,
+      "y": 0.38,
+      "label": "140s"
+     },
+     {
+      "uid": "",
+      "x": 150,
+      "y": 0.38,
+      "label": "150s"
+     },
+     {
+      "uid": "",
+      "x": 160,
+      "y": 0.48,
+      "label": "160s"
+     },
+     {
+      "uid": "",
+      "x": 170,
+      "y": 0.63,
+      "label": "170s"
+     },
+     {
+      "uid": "",
+      "x": 180,
+      "y": 0.77,
+      "label": "180s"
+     },
+     {
+      "uid": "",
+      "x": 190,
+      "y": 0.77,
+      "label": "190s"
+     },
+     {
+      "uid": "",
+      "x": 200,
+      "y": 1.25,
+      "label": "200s"
+     },
+     {
+      "uid": "",
+      "x": 210,
+      "y": 1.27,
+      "label": "210s"
+     },
+     {
+      "uid": "",
+      "x": 220,
+      "y": 1.27,
+      "label": "220s"
+     },
+     {
+      "uid": "",
+      "x": 230,
+      "y": 1.27,
+      "label": "230s"
+     },
+     {
+      "uid": "",
+      "x": 240,
+      "y": 1.27,
+      "label": "240s"
+     },
+     {
+      "uid": "",
+      "x": 250,
+      "y": 0.98,
+      "label": "250s"
+     },
+     {
+      "uid": "",
+      "x": 260,
+      "y": 0.75,
+      "label": "260s"
+     },
+     {
+      "uid": "",
+      "x": 270,
+      "y": 0.8,
+      "label": "270s"
+     },
+     {
+      "uid": "",
+      "x": 280,
+      "y": 0.8,
+      "label": "280s"
+     },
+     {
+      "uid": "",
+      "x": 290,
+      "y": 0.8,
+      "label": "290s"
+     },
+     {
+      "uid": "",
+      "x": 300,
+      "y": 0.76,
+      "label": "300s"
+     },
+     {
+      "uid": "",
+      "x": 310,
+      "y": 0.75,
+      "label": "310s"
+     },
+     {
+      "uid": "",
+      "x": 320,
+      "y": 0.95,
+      "label": "320s"
+     },
+     {
+      "uid": "",
+      "x": 330,
+      "y": 1.15,
+      "label": "330s"
+     },
+     {
+      "uid": "",
+      "x": 340,
+      "y": 1.15,
+      "label": "340s"
+     },
+     {
+      "uid": "",
+      "x": 350,
+      "y": 1.15,
+      "label": "350s"
+     },
+     {
+      "uid": "",
+      "x": 360,
+      "y": 1.15,
+      "label": "360s"
+     },
+     {
+      "uid": "",
+      "x": 370,
+      "y": 1.18,
+      "label": "370s"
+     },
+     {
+      "uid": "",
+      "x": 380,
+      "y": 1.14,
+      "label": "380s"
+     },
+     {
+      "uid": "",
+      "x": 390,
+      "y": 1.14,
+      "label": "390s"
+     },
+     {
+      "uid": "",
+      "x": 400,
+      "y": 0.11,
+      "label": "400s"
+     },
+     {
+      "uid": "",
+      "x": 410,
+      "y": 0.0,
+      "label": "410s"
+     },
+     {
+      "uid": "",
+      "x": 420,
+      "y": 0.0,
+      "label": "420s"
+     },
+     {
+      "uid": "",
+      "x": 430,
+      "y": 0.0,
+      "label": "430s"
+     },
+     {
+      "uid": "",
+      "x": 440,
+      "y": 0.0,
+      "label": "440s"
+     }
+    ]
+   }
+  },
+  "T11_markings": {
+   "status": "literature",
+   "effect": "-",
+   "observed": "No inscriptions, numerals or scale marks on any known example (Guggenberger 1999, 2001)."
+  },
+  "T12_wear": {
+   "status": "literature",
+   "effect": "-",
+   "observed": "Many drilled hole rims look unused, 'as new' (Guggenberger 1999); no systematic wear study exists."
+  },
+  "T13_residue": {
+   "status": "inconclusive",
+   "effect": null,
+   "observed": "Only one report (wax inside Feldberg, c. 1900), considered doubtful (Guggenberger 1999). Inconclusive."
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "Rangefinder (military distance measurement)",
+   "score": -3.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T1_military",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    },
+    {
+     "test": "T11_markings",
+     "predicted": "+",
+     "agree": false
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H02",
+   "name": "Surveying instrument (land survey, levelling)",
+   "score": -2.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T3_roads",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    },
+    {
+     "test": "T11_markings",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H03",
+   "name": "Gauge for water-pipe (fistula) calibres",
+   "score": -2.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H04",
+   "name": "Gauge for coin blanks",
+   "score": -2.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H05",
+   "name": "Workshop gauge / standard measure (general)",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H06",
+   "name": "Ring-size gauge",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H07",
+   "name": "Agricultural sun-calendar for sowing winter grain (Wagemans)",
+   "score": 0.5,
+   "verdict": "mixed",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T6_latitude",
+     "predicted": "+",
+     "agree": true
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "nw",
+     "agree": true
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H08",
+   "name": "Astronomical sighting instrument (other)",
+   "score": 0.5,
+   "verdict": "mixed",
+   "matches": [
+    {
+     "test": "T6_latitude",
+     "predicted": "+",
+     "agree": true
+    },
+    {
+     "test": "T7_units",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T11_markings",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H09",
+   "name": "Candle holder (multi-calibre)",
+   "score": -2.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T13_residue",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "name": "Knitting / glove-finger making tool",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "0",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    },
+    {
+     "test": "T13_residue",
+     "predicted": "+",
+     "agree": null
+    }
+   ]
+  },
+  {
+   "id": "H11",
+   "name": "Flower / vase / glass-vessel stand",
+   "score": -2.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H12",
+   "name": "Incense burner",
+   "score": -1.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T2_sanctuary",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T13_residue",
+     "predicted": "+",
+     "agree": null
+    }
+   ]
+  },
+  {
+   "id": "H13",
+   "name": "Sceptre or staff finial (insignia of status/office)",
+   "score": 0.0,
+   "verdict": "mixed",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T11_markings",
+     "predicted": "-",
+     "agree": true
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "-",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "H14",
+   "name": "Military standard component",
+   "score": -2.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T1_military",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H15",
+   "name": "Mace head / weapon",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T1_military",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H16",
+   "name": "Purely decorative ornament",
+   "score": -1.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "0",
+     "agree": null
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H17",
+   "name": "Bronze-caster's masterpiece / showpiece",
+   "score": 0.0,
+   "verdict": "mixed",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "0",
+     "agree": null
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T8_size_spread",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T4_urban",
+     "predicted": "+",
+     "agree": null
+    }
+   ]
+  },
+  {
+   "id": "H18",
+   "name": "Toy / children's plaything",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H19",
+   "name": "Gaming die or game piece",
+   "score": -3.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T11_markings",
+     "predicted": "+",
+     "agree": false
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H20",
+   "name": "Cup-and-ball (bilboquet) or ring-toss game",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "practical",
+     "agree": false
+    },
+    {
+     "test": "T12_wear",
+     "predicted": "+",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "H21",
+   "name": "Divination device (fortune-telling die, pendulum)",
+   "score": -1.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T10_date",
+     "predicted": "crisis",
+     "agree": false
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "nw",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "H22",
+   "name": "Public cult / temple object",
+   "score": 0.0,
+   "verdict": "mixed",
+   "matches": [
+    {
+     "test": "T2_sanctuary",
+     "predicted": "+",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "nw",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "H23",
+   "name": "Private amulet / magical or theurgic device",
+   "score": -2.0,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T2_sanctuary",
+     "predicted": "0",
+     "agree": null
+    },
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T10_date",
+     "predicted": "crisis",
+     "agree": false
+    },
+    {
+     "test": "T4_urban",
+     "predicted": "0",
+     "agree": null
+    }
+   ]
+  },
+  {
+   "id": "H24",
+   "name": "Druidic / Celtic religious insignia",
+   "score": 0.0,
+   "verdict": "mixed",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "nw",
+     "agree": true
+    },
+    {
+     "test": "T4_urban",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T1_military",
+     "predicted": "-",
+     "agree": null
+    }
+   ]
+  },
+  {
+   "id": "H25",
+   "name": "Cosmic / Platonic symbol of the universe",
+   "score": -1.5,
+   "verdict": "contradicted",
+   "matches": [
+    {
+     "test": "T5_context",
+     "predicted": "ritual",
+     "agree": false
+    },
+    {
+     "test": "T7_units",
+     "predicted": "-",
+     "agree": null
+    },
+    {
+     "test": "T11_markings",
+     "predicted": "-",
+     "agree": true
+    },
+    {
+     "test": "T9_extent",
+     "predicted": "empire",
+     "agree": false
+    }
+   ]
+  }
+ ]
+}
