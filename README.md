@@ -19,7 +19,7 @@ Gallo-Roman bronze dodecahedra (2nd–4th c. AD, ~130 known) have no agreed func
 | [AWMC geodata](https://github.com/AWMC/geodata) | roads, walls, province boundaries c. AD 200 | ODbL 1.0 |
 | [DARE](https://dh.gu.se/dare/) (Å. Åhlfeldt) | base map tiles | CC BY 4.0 |
 
-Derived layers in `data/layers/` that come from AWMC are released under ODbL 1.0.
+Derived layers in `data/layers/` that come from AWMC are released under ODbL 1.0. Code in `scripts/`, `analysis/` and `site/` is MIT (see `LICENSE`).
 
 ## First results (2026-11-23)
 138 objects: Guggenberger's 129 plus 9 newer or unlisted finds (e.g. Norton Disney 2023, Deonica 2021, Kortessem 2021). 115 are mapped, 112 of them to town level or better, and 71 have measured holes.
