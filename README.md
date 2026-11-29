@@ -2,6 +2,8 @@
 
 **Map: https://mkebiclioglu.github.io/roman-dodecahedra/** · **Dataset: https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra**
 
+[![Hugging Face downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fmkebiclioglu%2Froman-dodecahedra%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=HF%20downloads&style=flat-square)](https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra)
+
 Gallo-Roman bronze dodecahedra (2nd–4th c. AD, ~130 known) have no agreed function. This repo compiles a sourced per-object dataset and tests 25 proposed explanations against it: where the objects were found, in what contexts, when, and how their holes are sized. The results go on an interactive map.
 
 - `analysis/hypotheses.json`: pre-registered predictions for each hypothesis (committed before the results)
